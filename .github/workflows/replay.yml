@@ -19,3 +19,29 @@ jobs:
         run: python -B demo.py --check
       - name: Check replay controls on desktop and mobile
         run: python -B demo/check_browser.py "$(command -v google-chrome)"
+      - name: Stage only the verified replay
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: install -D -m 644 demo/index.html _site/index.html
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - name: Publish interactive checkout replay
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

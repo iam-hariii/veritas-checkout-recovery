@@ -6,7 +6,7 @@
 
 Veritas tests that question with real Saleor GraphQL mutations in a local fixture. It checks current restrictions before commit, protects the remaining cart and lets a buyer confirm a fresh offer after a verified release.
 
-**[Demo walkthrough](docs/DEMO.md) · [Architecture](#how-checkout-stays-safe) · [Evidence](research/phase39-report.json) · [Release assessment](research/RELEASE.md)**
+**[Try the interactive demo](https://iam-hariii.github.io/veritas-checkout-recovery/) · [Walkthrough](docs/DEMO.md) · [Architecture](#how-checkout-stays-safe) · [Evidence](research/phase39-report.json) · [Releases](https://github.com/iam-hariii/veritas-checkout-recovery/releases)**
 
 ## Six additional purchases, no baseline orders lost
 
@@ -25,7 +25,7 @@ These were deliberately selected, zero-total cases with scripted buyers. The exp
 
 ## Try the replay
 
-Download or clone this repository and open [demo/index.html](demo/index.html) locally. It works offline. Start with **Release during checkout**, then switch to **Block during checkout** and **Buyer declines**. Only the first should recover an order.
+Open the [hosted replay](https://iam-hariii.github.io/veritas-checkout-recovery/) or download this repository and open [demo/index.html](demo/index.html) offline. Start with **Release during checkout**, then switch to **Block during checkout** and **Buyer declines**. Only the first should recover an order.
 
 [![Side-by-side checkout replay showing a rollback followed by a fresh purchase of item B while item A remains in the cart](docs/replay.png)](docs/DEMO.md)
 

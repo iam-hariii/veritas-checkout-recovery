@@ -1,6 +1,6 @@
 # Three-minute Veritas demo
 
-Open [the replay](../demo/index.html) from an extracted copy of the repository. No service, login or internet access is required. If presenting from GitHub, download the HTML file and open it in a browser. The page embeds its data. It never submits an order.
+Open [the hosted replay](https://iam-hariii.github.io/veritas-checkout-recovery/) or open [demo/index.html](../demo/index.html) from an extracted copy for an offline presentation. The page embeds its data and never submits an order.
 
 ## 0:00–0:30 · Set the stakes
 
