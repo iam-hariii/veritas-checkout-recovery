@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+.env*
+.phase*.yaml
+*.sqlite*
+*.db
+*.zip
+research/release/
+research/replay-*/
+.DS_Store
+Thumbs.db

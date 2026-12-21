@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="788" viewBox="0 0 1200 788" role="img" aria-labelledby="title desc">
+<title id="title">Veritas checkout architecture</title>
+<desc id="desc">The event log closes a listing. Reconciliation reopens only the captured revision. A transaction locks the cart, runs Saleor and rechecks every purchased line against the latest gate. The order and receipts commit together or roll back. A fresh offer requires a verified release and a new buyer confirmation.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#286c68"/></marker>
+ <marker id="stop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a55126"/></marker>
+ <style>
+ text{font-family:Arial,Helvetica,sans-serif;fill:#143436;font-size:18px}
+ .title{font-weight:bold;font-size:33px;fill:white}
+ .label{font-family:monospace;font-size:15px;font-weight:bold;letter-spacing:1.5px;fill:#1b625b}
+ .h{font-size:22px;font-weight:bold}.sub{fill:#3e5c5d}.light{fill:#9ae9d1}
+ .box{fill:white;stroke:#b8d0ca;stroke-width:1.5}
+ .edge{fill:none;stroke:#286c68;stroke-width:2.5;marker-end:url(#arrow)}
+ </style>
+</defs>
+<rect width="1200" height="788" rx="18" fill="#f3f7f5"/>
+<path d="M0 18Q0 0 18 0H1182Q1200 0 1200 18V88H0Z" fill="#102d31"/>
+<text x="36" y="55" class="title">Veritas  /  Guarded checkout</text>
+<text x="1162" y="51" class="label light" text-anchor="end">LOCAL SALEOR 3.23</text>
+<text x="36" y="126" class="label">01   RESTRICTION HISTORY</text>
+<rect x="36" y="147" width="320" height="130" rx="12" class="box"/>
+<text x="56" y="184" class="h">Record and close</text>
+<text x="56" y="218" class="sub">Log the event in PostgreSQL.</text><text x="56" y="245" class="sub">Disable the listing atomically.</text>
+<path class="edge" d="M356 212H416"/>
+<rect x="420" y="147" width="337" height="130" rx="12" class="box"/>
+<text x="440" y="184" class="h">Replay each restriction</text>
+<text x="440" y="218" class="sub">SQLite workers check history</text><text x="440" y="245" class="sub">and prepare the same revision.</text>
+<path class="edge" d="M757 212H817"/>
+<rect x="821" y="147" width="343" height="130" rx="12" fill="#d1f3e8" stroke="#70bca7"/>
+<text x="841" y="184" class="h">Publish conditionally</text>
+<text x="841" y="218" class="sub">Reopen only if still approved</text><text x="841" y="245" class="sub">at the current listing revision.</text>
+<rect x="22" y="323" width="1156" height="322" rx="15" fill="#e5f0ed" stroke="#8caba4" stroke-dasharray="7 6"/>
+<text x="44" y="358" class="label">02   ONE POSTGRESQL TRANSACTION</text>
+<path class="edge" d="M992 277V382"/>
+<text x="975" y="311" class="sub" text-anchor="end">Read current eligibility at commit</text>
+<rect x="44" y="386" width="312" height="128" rx="12" class="box"/>
+<text x="63" y="421" class="h">Lock the stored cart</text>
+<text x="63" y="455" class="sub">Verify buyer consent, lines,</text><text x="63" y="482" class="sub">terms and listing revisions.</text>
+<path class="edge" d="M356 450H416"/>
+<rect x="420" y="386" width="337" height="128" rx="12" class="box"/>
+<text x="440" y="421" class="h">Run Saleor mutations</text>
+<text x="440" y="455" class="sub">For a split, order the chosen</text><text x="440" y="482" class="sub">line and verify the remainder.</text>
+<path class="edge" d="M757 450H817"/>
+<rect x="821" y="386" width="333" height="128" rx="12" fill="#143e42"/>
+<text x="841" y="421" class="h" style="fill:white">Recheck under lock</text>
+<text x="841" y="455" class="light">Is every purchased line still</text><text x="841" y="482" class="light">open at the exact revision?</text>
+<path class="edge" d="M1020 514V554"/>
+<path d="M902 514V535H586V554" stroke="#a55126" fill="none" stroke-width="2.5" marker-end="url(#stop)"/>
+<rect x="420" y="558" width="337" height="65" rx="10" fill="#fff2e4" stroke="#d4a16e"/>
+<text x="588" y="599" class="h" text-anchor="middle" style="fill:#8d4623">No  /  Roll back all changes</text>
+<rect x="821" y="558" width="333" height="65" rx="10" fill="#cbf3e4" stroke="#70bca7"/>
+<text x="987" y="598" text-anchor="middle" style="font-weight:bold;fill:#104e42">Yes  /  Commit order + receipts</text>
+<text x="200" y="581" text-anchor="middle" style="font-weight:bold">Rollback preserves the cart</text>
+<text x="200" y="605" text-anchor="middle">No order or receipt persists</text>
+<text x="36" y="684" class="label">03   RECOVERY RULES</text>
+<text x="36" y="721"><tspan font-weight="bold">Known rollback</tspan><tspan dx="22">Wait for verified release. Offer one replacement with the original expiry and unchanged terms.</tspan></text>
+<text x="36" y="755"><tspan font-weight="bold">Unknown result</tspan><tspan dx="17">Check the persisted order and receipt before considering any retry.</tspan></text>
+</svg>

@@ -1,0 +1,66 @@
+diff --git a/saleor/graphql/product/tests/mutations/test_variant_availability_contention.py b/saleor/graphql/product/tests/mutations/test_variant_availability_contention.py
+new file mode 100644
+--- /dev/null
++++ b/saleor/graphql/product/tests/mutations/test_variant_availability_contention.py
+@@ -0,0 +1,61 @@
++import time
++from concurrent.futures import ThreadPoolExecutor
++from threading import Event
++
++import pytest
++from django.db import connections, transaction
++
++from saleor.graphql.product.mutations.channels import (
++    ProductVariantChannelListingAvailabilityUpdate,
++)
++from saleor.product.models import ProductVariantChannelListing
++
++
++@pytest.mark.django_db(transaction=True)
++@pytest.mark.parametrize("requested", [True, False])
++def test_availability_decision_uses_committed_listing(variant, channel_USD, requested):
++    listing = variant.channel_listings.get(channel=channel_USD)
++    assert listing.is_available_for_purchase
++    ready = Event()
++    with connections["default"].cursor() as cursor:
++        cursor.execute("SELECT pg_backend_pid()")
++        waiting_pid = cursor.fetchone()[0]
++
++    def disable_listing():
++        db = connections["default"]
++        try:
++            with transaction.atomic():
++                changed = ProductVariantChannelListing.objects.filter(
++                    pk=listing.pk
++                ).update(is_available_for_purchase=False)
++                assert changed == 1
++                with db.cursor() as cursor:
++                    ready.set()
++                    deadline = time.monotonic() + 10
++                    while time.monotonic() < deadline:
++                        cursor.execute(
++                            "SELECT pg_backend_pid() = ANY(pg_blocking_pids(%s))",
++                            [waiting_pid],
++                        )
++                        if cursor.fetchone()[0]:
++                            return
++                        time.sleep(0.005)
++                    raise AssertionError("Listing reader never waited on the writer")
++        finally:
++            db.close()
++
++    with ThreadPoolExecutor(max_workers=1) as executor:
++        writer = executor.submit(disable_listing)
++        assert ready.wait(12)
++        with transaction.atomic():
++            updates = (
++                ProductVariantChannelListingAvailabilityUpdate.get_listings_to_update(
++                    variant, {channel_USD.pk: {"is_available_for_purchase": requested}}
++                )
++            )
++        writer.result()
++
++    # The writer committed False. Reopening needs a change, disabling is a no-op.
++    assert [item.pk for item in updates] == ([listing.pk] if requested else [])
++    if updates:
++        assert updates[0].is_available_for_purchase is True

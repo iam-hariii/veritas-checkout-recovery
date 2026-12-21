@@ -1,0 +1,27 @@
+[
+  {
+    "requests": 8000,
+    "outcomes": {
+      "admitted": 7192,
+      "expired": 808
+    },
+    "peak": 4,
+    "duration_s": 5.192867,
+    "p95_wait_ms": 10.1221,
+    "admitted_past_deadline": 0,
+    "capacity_violations": 0
+  },
+  {
+    "requests": 32000,
+    "outcomes": {
+      "busy": 29565,
+      "admitted": 1672,
+      "expired": 763
+    },
+    "peak": 4,
+    "duration_s": 3.1236605,
+    "p95_wait_ms": 28.6805,
+    "admitted_past_deadline": 0,
+    "capacity_violations": 0
+  }
+]

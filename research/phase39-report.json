@@ -1,0 +1,47 @@
+{
+  "phase": 39,
+  "prior_timed_race_outcomes": {
+    "partial": 15,
+    "abandoned": 5,
+    "stale": 6,
+    "refresh": 6
+  },
+  "prior_sources": [
+    "saleor38-verified-e92f20e95d.jsonl",
+    "saleor38-repeat-0e6abd2241.jsonl",
+    "saleor38-idle-verified-c823b88d54.jsonl",
+    "saleor38-idle-repeat-e9a7ddbded.jsonl"
+  ],
+  "sources": [
+    "saleor39-verified-e452b8880c.jsonl",
+    "saleor39-repeat-d1813054bc.jsonl"
+  ],
+  "observed": {
+    "control": {
+      "carts": 26,
+      "approval_changed": 12,
+      "stale": 4,
+      "ordered": 4,
+      "unchanged": 22
+    },
+    "candidate": {
+      "carts": 26,
+      "approval_changed": 2,
+      "stale": 4,
+      "ordered": 10,
+      "unchanged": 16
+    }
+  },
+  "baseline_orders_preserved": 4,
+  "additional_orders": 6,
+  "lost_orders": 0,
+  "verification": {
+    "orders": 14,
+    "openings": 56,
+    "retained": 14,
+    "unsafe_restores": 0,
+    "restricted_commits": 0,
+    "duplicate_orders": 0
+  },
+  "scope": "Scripted paired cases, explicit consent, zero-total local Saleor"
+}

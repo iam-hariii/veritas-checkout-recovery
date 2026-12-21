@@ -1,0 +1,780 @@
+{
+  "image": "sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056",
+  "existing_carts": 100,
+  "concurrent_groups": 16,
+  "background": {
+    "committed": 81,
+    "closed": 291,
+    "stale": 5
+  },
+  "orders": 157,
+  "receipts": 191,
+  "zero_price_lines": 191,
+  "openings": 24,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "retained": 42,
+  "sensitivity": {
+    "fixed": {
+      "by_share": {
+        "5000": {
+          "eventual": 90000,
+          "within_10s": 90000
+        },
+        "2000": {
+          "eventual": 60000,
+          "within_10s": 60000
+        },
+        "8000": {
+          "eventual": 120000,
+          "within_10s": 120000
+        }
+      },
+      "eventual": 270000,
+      "within_10s": 270000
+    },
+    "held_majority": {
+      "by_share": {
+        "5000": {
+          "eventual": 110000,
+          "within_10s": 100000
+        },
+        "2000": {
+          "eventual": 92000,
+          "within_10s": 88000
+        },
+        "8000": {
+          "eventual": 128000,
+          "within_10s": 112000
+        }
+      },
+      "eventual": 330000,
+      "within_10s": 300000
+    },
+    "eligible_majority": {
+      "by_share": {
+        "5000": {
+          "eventual": 80000,
+          "within_10s": 80000
+        },
+        "2000": {
+          "eventual": 44000,
+          "within_10s": 44000
+        },
+        "8000": {
+          "eventual": 116000,
+          "within_10s": 116000
+        }
+      },
+      "eventual": 240000,
+      "within_10s": 240000
+    },
+    "retry": {
+      "by_share": {
+        "5000": {
+          "eventual": 100000,
+          "within_10s": 80000
+        },
+        "2000": {
+          "eventual": 100000,
+          "within_10s": 80000
+        },
+        "8000": {
+          "eventual": 100000,
+          "within_10s": 80000
+        }
+      },
+      "eventual": 300000,
+      "within_10s": 240000
+    },
+    "split": {
+      "by_share": {
+        "5000": {
+          "eventual": 70000,
+          "within_10s": 70000
+        },
+        "2000": {
+          "eventual": 28000,
+          "within_10s": 28000
+        },
+        "8000": {
+          "eventual": 112000,
+          "within_10s": 112000
+        }
+      },
+      "eventual": 210000,
+      "within_10s": 210000
+    },
+    "value_aware": {
+      "by_share": {
+        "5000": {
+          "eventual": 90000,
+          "within_10s": 90000
+        },
+        "2000": {
+          "eventual": 92000,
+          "within_10s": 88000
+        },
+        "8000": {
+          "eventual": 116000,
+          "within_10s": 116000
+        }
+      },
+      "eventual": 298000,
+      "within_10s": 294000
+    }
+  },
+  "strategies": {
+    "fixed": {
+      "outcomes": {
+        "committed": 4,
+        "partial": 10,
+        "refresh": 2
+      },
+      "orders": 14,
+      "units": 18,
+      "within_10s": 14,
+      "median_result_s": 5.5023809605,
+      "median_order_s": 5.679662254,
+      "modeled_value": {
+        "2000": 60000,
+        "5000": 90000,
+        "8000": 120000
+      }
+    },
+    "held_majority": {
+      "outcomes": {
+        "committed": 8,
+        "partial": 6,
+        "refresh": 2
+      },
+      "orders": 14,
+      "units": 22,
+      "within_10s": 12,
+      "median_result_s": 8.195181693,
+      "median_order_s": 8.576706149500001,
+      "modeled_value": {
+        "2000": 92000,
+        "5000": 110000,
+        "8000": 128000
+      }
+    },
+    "eligible_majority": {
+      "outcomes": {
+        "committed": 2,
+        "partial": 12,
+        "stale": 1,
+        "refresh": 1
+      },
+      "orders": 14,
+      "units": 16,
+      "within_10s": 14,
+      "median_result_s": 3.5925728169999998,
+      "median_order_s": 3.6587160145,
+      "modeled_value": {
+        "2000": 44000,
+        "5000": 80000,
+        "8000": 116000
+      }
+    },
+    "retry": {
+      "outcomes": {
+        "committed": 10,
+        "expired": 6
+      },
+      "orders": 10,
+      "units": 20,
+      "within_10s": 8,
+      "median_result_s": 9.2104945,
+      "median_order_s": 7.431866445000001,
+      "modeled_value": {
+        "2000": 100000,
+        "5000": 100000,
+        "8000": 100000
+      }
+    },
+    "split": {
+      "outcomes": {
+        "partial": 14,
+        "stale": 2
+      },
+      "orders": 14,
+      "units": 14,
+      "within_10s": 14,
+      "median_result_s": 1.8476535250000001,
+      "median_order_s": 1.8476535250000001,
+      "modeled_value": {
+        "2000": 28000,
+        "5000": 70000,
+        "8000": 112000
+      }
+    }
+  },
+  "advice": {
+    "fixed": {
+      "full": 4,
+      "correct": 8,
+      "split": 10,
+      "wrong": 6,
+      "refresh": 2,
+      "neither_control": 2
+    },
+    "held_majority": {
+      "full": 8,
+      "correct": 12,
+      "split": 6,
+      "refresh": 2,
+      "neither_control": 2,
+      "wrong": 2
+    },
+    "eligible_majority": {
+      "full": 2,
+      "correct": 6,
+      "split": 13,
+      "wrong": 8,
+      "neither_control": 2,
+      "refresh": 1
+    }
+  },
+  "paired": {
+    "fixed": {
+      "eligible": 5000,
+      "fixed": {
+        "value": 90000,
+        "within_window_value": 90000,
+        "orders": 14,
+        "within_window_orders": 14
+      },
+      "value_aware": {
+        "value": 90000,
+        "within_window_value": 90000,
+        "orders": 14,
+        "within_window_orders": 14
+      },
+      "comparisons": {
+        "equal": 16
+      }
+    },
+    "held_majority": {
+      "eligible": 2000,
+      "fixed": {
+        "value": 60000,
+        "within_window_value": 60000,
+        "orders": 14,
+        "within_window_orders": 14
+      },
+      "value_aware": {
+        "value": 92000,
+        "within_window_value": 88000,
+        "orders": 14,
+        "within_window_orders": 12
+      },
+      "comparisons": {
+        "equal": 12,
+        "better": 4
+      }
+    },
+    "eligible_majority": {
+      "eligible": 8000,
+      "fixed": {
+        "value": 120000,
+        "within_window_value": 120000,
+        "orders": 14,
+        "within_window_orders": 14
+      },
+      "value_aware": {
+        "value": 116000,
+        "within_window_value": 116000,
+        "orders": 14,
+        "within_window_orders": 14
+      },
+      "comparisons": {
+        "equal": 14,
+        "worse": 2
+      }
+    }
+  },
+  "groups": [
+    {
+      "index": 0,
+      "scenario": "release",
+      "held": "B",
+      "delay": 0.25,
+      "results": {
+        "fixed": "committed",
+        "held_majority": "committed",
+        "eligible_majority": "committed",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "full",
+          "observed_s": 1.052184596,
+          "finished_s": 5.999655575
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 1.090389606,
+          "finished_s": 7.138987079
+        },
+        "eligible_majority": {
+          "action": "full",
+          "observed_s": 1.105762725,
+          "finished_s": 7.975745129
+        }
+      }
+    },
+    {
+      "index": 1,
+      "scenario": "release",
+      "held": "A",
+      "delay": 6.25,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "committed",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.007050933,
+          "finished_s": 5.040106339
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 6.714790013,
+          "finished_s": 7.95855526
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.01290295,
+          "finished_s": 3.554458764
+        }
+      }
+    },
+    {
+      "index": 2,
+      "scenario": "hold",
+      "held": "B",
+      "delay": 0,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "partial",
+        "eligible_majority": "partial",
+        "retry": "expired",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.047978052,
+          "finished_s": 6.147164826
+        },
+        "held_majority": {
+          "action": "split",
+          "observed_s": 8.011806552,
+          "finished_s": 10.278610997
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.022751822,
+          "finished_s": 3.245059003
+        }
+      }
+    },
+    {
+      "index": 4,
+      "scenario": "hold",
+      "held": "A",
+      "delay": 0,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "partial",
+        "eligible_majority": "partial",
+        "retry": "expired",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.020101882,
+          "finished_s": 5.79615556
+        },
+        "held_majority": {
+          "action": "split",
+          "observed_s": 8.013831007,
+          "finished_s": 9.442182416
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.031166767,
+          "finished_s": 3.112950448
+        }
+      }
+    },
+    {
+      "index": 5,
+      "scenario": "hold",
+      "held": "A",
+      "delay": 0,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "partial",
+        "eligible_majority": "partial",
+        "retry": "expired",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.015668406,
+          "finished_s": 6.660795198
+        },
+        "held_majority": {
+          "action": "split",
+          "observed_s": 8.045013961,
+          "finished_s": 9.288975734
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.015468348,
+          "finished_s": 3.686745159
+        }
+      }
+    },
+    {
+      "index": 6,
+      "scenario": "release",
+      "held": "B",
+      "delay": 4.75,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "committed",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.025353198,
+          "finished_s": 4.963682986
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 5.141156927,
+          "finished_s": 6.696895815
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.008278593,
+          "finished_s": 3.63068687
+        }
+      }
+    },
+    {
+      "index": 7,
+      "scenario": "race",
+      "held": "A",
+      "delay": 0,
+      "results": {
+        "fixed": "refresh",
+        "held_majority": "refresh",
+        "eligible_majority": "stale",
+        "retry": "expired",
+        "split": "stale"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "refresh",
+          "observed_s": 4.026042855,
+          "finished_s": 4.026077855
+        },
+        "held_majority": {
+          "action": "refresh",
+          "observed_s": 8.010884104,
+          "finished_s": 8.010937885
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.046325464,
+          "finished_s": 3.460315336
+        }
+      }
+    },
+    {
+      "index": 8,
+      "scenario": "release",
+      "held": "A",
+      "delay": 2.5,
+      "results": {
+        "fixed": "committed",
+        "held_majority": "committed",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "full",
+          "observed_s": 2.856179791,
+          "finished_s": 8.276027279
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 2.854917232,
+          "finished_s": 8.363491374
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.029077935,
+          "finished_s": 7.025440703
+        }
+      }
+    },
+    {
+      "index": 9,
+      "scenario": "release",
+      "held": "B",
+      "delay": 8.5,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "partial",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.062775787,
+          "finished_s": 5.441592973
+        },
+        "held_majority": {
+          "action": "split",
+          "observed_s": 8.008873615,
+          "finished_s": 9.780306911
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.074192647,
+          "finished_s": 4.116987945
+        }
+      }
+    },
+    {
+      "index": 11,
+      "scenario": "release",
+      "held": "B",
+      "delay": 0.25,
+      "results": {
+        "fixed": "committed",
+        "held_majority": "committed",
+        "eligible_majority": "committed",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "full",
+          "observed_s": 1.058849768,
+          "finished_s": 4.369124893
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 1.047453358,
+          "finished_s": 4.478192837
+        },
+        "eligible_majority": {
+          "action": "full",
+          "observed_s": 1.094067241,
+          "finished_s": 4.564088819
+        }
+      }
+    },
+    {
+      "index": 13,
+      "scenario": "release",
+      "held": "A",
+      "delay": 2.5,
+      "results": {
+        "fixed": "committed",
+        "held_majority": "committed",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "full",
+          "observed_s": 3.149370172,
+          "finished_s": 4.782072864
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 3.140248953,
+          "finished_s": 6.477947826
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.036411067,
+          "finished_s": 3.500839073
+        }
+      }
+    },
+    {
+      "index": 14,
+      "scenario": "race",
+      "held": "A",
+      "delay": 0,
+      "results": {
+        "fixed": "refresh",
+        "held_majority": "refresh",
+        "eligible_majority": "refresh",
+        "retry": "expired",
+        "split": "stale"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "refresh",
+          "observed_s": 4.012332539,
+          "finished_s": 4.012372043
+        },
+        "held_majority": {
+          "action": "refresh",
+          "observed_s": 8.026724021,
+          "finished_s": 8.026872012
+        },
+        "eligible_majority": {
+          "action": "refresh",
+          "observed_s": 2.029130742,
+          "finished_s": 2.029153655
+        }
+      }
+    },
+    {
+      "index": 15,
+      "scenario": "release",
+      "held": "A",
+      "delay": 6.25,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "committed",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.049276349,
+          "finished_s": 5.18076806
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 6.623490604,
+          "finished_s": 7.778441796
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.040975399,
+          "finished_s": 3.915724837
+        }
+      }
+    },
+    {
+      "index": 16,
+      "scenario": "release",
+      "held": "B",
+      "delay": 8.5,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "partial",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.011594937,
+          "finished_s": 5.563168948
+        },
+        "held_majority": {
+          "action": "split",
+          "observed_s": 8.01663406,
+          "finished_s": 14.575058357
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.029974326,
+          "finished_s": 4.030354996
+        }
+      }
+    },
+    {
+      "index": 17,
+      "scenario": "hold",
+      "held": "B",
+      "delay": 0,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "partial",
+        "eligible_majority": "partial",
+        "retry": "expired",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.008933296,
+          "finished_s": 6.185021318
+        },
+        "held_majority": {
+          "action": "split",
+          "observed_s": 8.043998938,
+          "finished_s": 9.449540165
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.046920833,
+          "finished_s": 3.038200049
+        }
+      }
+    },
+    {
+      "index": 19,
+      "scenario": "release",
+      "held": "B",
+      "delay": 4.75,
+      "results": {
+        "fixed": "partial",
+        "held_majority": "committed",
+        "eligible_majority": "partial",
+        "retry": "committed",
+        "split": "partial"
+      },
+      "decisions": {
+        "fixed": {
+          "action": "split",
+          "observed_s": 4.030966202,
+          "finished_s": 5.875003137
+        },
+        "held_majority": {
+          "action": "full",
+          "observed_s": 5.241746153,
+          "finished_s": 8.789920925
+        },
+        "eligible_majority": {
+          "action": "split",
+          "observed_s": 2.035485575,
+          "finished_s": 3.233423893
+        }
+      }
+    }
+  ],
+  "source": "saleor26-verified-8cd02f0964.jsonl"
+}

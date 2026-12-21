@@ -1,0 +1,16 @@
+{
+  "phase": 31,
+  "worker_crashes": 2,
+  "closed_attempts": 3,
+  "openings": 6,
+  "stale_publications_blocked": 1,
+  "rolled_back_disconnects": 1,
+  "recovered_orders": 1,
+  "duplicate_orders": 0,
+  "unauthorized_lookups_denied": 2,
+  "invalid_lookups_denied": 3,
+  "retained": 1,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "source": "saleor31-verified-527557c1e2.jsonl"
+}

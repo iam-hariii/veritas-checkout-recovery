@@ -1,0 +1,1155 @@
+{
+  "image": "sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056",
+  "existing_carts": 104,
+  "concurrent_groups": 24,
+  "background": {
+    "committed": 100,
+    "closed": 403,
+    "stale": 2
+  },
+  "orders": 176,
+  "receipts": 202,
+  "zero_price_lines": 202,
+  "openings": 34,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "retained": 50,
+  "consents": {
+    "used": 50,
+    "ready": 6
+  },
+  "timed": {
+    "immediate": {
+      "carts": 24,
+      "outcomes": {
+        "partial": 24
+      },
+      "abandoned": 0,
+      "orders": 24,
+      "on_time": 24,
+      "in_flight_at_limit": 0,
+      "units": 24,
+      "median_result_s": 1.658611619,
+      "eventual_value": {
+        "2000": 48000,
+        "5000": 120000,
+        "8000": 192000
+      },
+      "on_time_value": {
+        "2000": 48000,
+        "5000": 120000,
+        "8000": 192000
+      }
+    },
+    "budget": {
+      "carts": 24,
+      "outcomes": {
+        "partial": 8,
+        "committed": 10,
+        "refresh": 6
+      },
+      "abandoned": 0,
+      "orders": 18,
+      "on_time": 16,
+      "in_flight_at_limit": 2,
+      "units": 28,
+      "median_result_s": 5.018048123,
+      "eventual_value": {
+        "2000": 116000,
+        "5000": 140000,
+        "8000": 164000
+      },
+      "on_time_value": {
+        "2000": 112000,
+        "5000": 130000,
+        "8000": 148000
+      }
+    }
+  },
+  "by_limit": {
+    "3": {
+      "immediate": {
+        "carts": 8,
+        "outcomes": {
+          "partial": 8
+        },
+        "abandoned": 0,
+        "orders": 8,
+        "on_time": 8,
+        "in_flight_at_limit": 0,
+        "units": 8,
+        "median_result_s": 1.4405675225,
+        "eventual_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        },
+        "on_time_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        }
+      },
+      "budget": {
+        "carts": 8,
+        "outcomes": {
+          "partial": 4,
+          "refresh": 2,
+          "committed": 2
+        },
+        "abandoned": 0,
+        "orders": 6,
+        "on_time": 5,
+        "in_flight_at_limit": 1,
+        "units": 8,
+        "median_result_s": 2.613660419,
+        "eventual_value": {
+          "2000": 28000,
+          "5000": 40000,
+          "8000": 52000
+        },
+        "on_time_value": {
+          "2000": 26000,
+          "5000": 35000,
+          "8000": 44000
+        }
+      }
+    },
+    "6": {
+      "immediate": {
+        "carts": 8,
+        "outcomes": {
+          "partial": 8
+        },
+        "abandoned": 0,
+        "orders": 8,
+        "on_time": 8,
+        "in_flight_at_limit": 0,
+        "units": 8,
+        "median_result_s": 1.417550651,
+        "eventual_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        },
+        "on_time_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        }
+      },
+      "budget": {
+        "carts": 8,
+        "outcomes": {
+          "committed": 4,
+          "refresh": 2,
+          "partial": 2
+        },
+        "abandoned": 0,
+        "orders": 6,
+        "on_time": 6,
+        "in_flight_at_limit": 0,
+        "units": 10,
+        "median_result_s": 5.041920886,
+        "eventual_value": {
+          "2000": 44000,
+          "5000": 50000,
+          "8000": 56000
+        },
+        "on_time_value": {
+          "2000": 44000,
+          "5000": 50000,
+          "8000": 56000
+        }
+      }
+    },
+    "10": {
+      "immediate": {
+        "carts": 8,
+        "outcomes": {
+          "partial": 8
+        },
+        "abandoned": 0,
+        "orders": 8,
+        "on_time": 8,
+        "in_flight_at_limit": 0,
+        "units": 8,
+        "median_result_s": 2.2532624795,
+        "eventual_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        },
+        "on_time_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        }
+      },
+      "budget": {
+        "carts": 8,
+        "outcomes": {
+          "committed": 4,
+          "partial": 2,
+          "refresh": 2
+        },
+        "abandoned": 0,
+        "orders": 6,
+        "on_time": 5,
+        "in_flight_at_limit": 1,
+        "units": 10,
+        "median_result_s": 7.5124547505,
+        "eventual_value": {
+          "2000": 44000,
+          "5000": 50000,
+          "8000": 56000
+        },
+        "on_time_value": {
+          "2000": 42000,
+          "5000": 45000,
+          "8000": 48000
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": 2,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 204205278,
+      "finish_ns": 1111842380,
+      "mode": "slim"
+    },
+    {
+      "group": 2,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2020370388,
+      "finish_ns": 2802068970,
+      "mode": "slim"
+    },
+    {
+      "group": 3,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 175363058,
+      "finish_ns": 2358906657,
+      "mode": "baseline"
+    },
+    {
+      "group": 3,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2041783210,
+      "finish_ns": 4508544290,
+      "mode": "baseline"
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 426336428,
+      "finish_ns": 2649182044,
+      "mode": "baseline"
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4496109970,
+      "finish_ns": 6523789680,
+      "mode": "baseline"
+    },
+    {
+      "group": 5,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 270817740,
+      "finish_ns": 2543894377,
+      "mode": "slim"
+    },
+    {
+      "group": 5,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4543889090,
+      "finish_ns": 7017461443,
+      "mode": "slim"
+    },
+    {
+      "group": 6,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 236071922,
+      "finish_ns": 1962630582,
+      "mode": "slim"
+    },
+    {
+      "group": 6,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8117494429,
+      "finish_ns": 11368906627,
+      "mode": "slim"
+    },
+    {
+      "group": 7,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 547691982,
+      "finish_ns": 7335141691,
+      "mode": "baseline"
+    },
+    {
+      "group": 7,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8015292890,
+      "finish_ns": 9024106805,
+      "mode": "baseline"
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 123977082,
+      "finish_ns": 4036983575,
+      "mode": "baseline"
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 2625390675,
+      "finish_ns": 5417223069,
+      "mode": "baseline"
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 157361659,
+      "finish_ns": 1914650632,
+      "mode": "slim"
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 1287841244,
+      "finish_ns": 2481504823,
+      "mode": "slim"
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 145515283,
+      "finish_ns": 1286248943,
+      "mode": "slim"
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 2030605829,
+      "mode": "slim"
+    },
+    {
+      "group": 11,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 142784912,
+      "finish_ns": 1196131967,
+      "mode": "baseline"
+    },
+    {
+      "group": 11,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 2019209551,
+      "mode": "baseline"
+    },
+    {
+      "group": 12,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 110012584,
+      "finish_ns": 1124976235,
+      "mode": "baseline"
+    },
+    {
+      "group": 12,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 1142773694,
+      "finish_ns": 1853640629,
+      "mode": "baseline"
+    },
+    {
+      "group": 13,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 153230372,
+      "finish_ns": 1620580854,
+      "mode": "slim"
+    },
+    {
+      "group": 13,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 1471146765,
+      "finish_ns": 2769474110,
+      "mode": "slim"
+    },
+    {
+      "group": 14,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 165253947,
+      "finish_ns": 1812230609,
+      "mode": "slim"
+    },
+    {
+      "group": 14,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 8007448058,
+      "mode": "slim"
+    },
+    {
+      "group": 15,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 152599675,
+      "finish_ns": 1277519257,
+      "mode": "baseline"
+    },
+    {
+      "group": 15,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 8012111171,
+      "mode": "baseline"
+    },
+    {
+      "group": 16,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 253709765,
+      "finish_ns": 2092529040,
+      "mode": "baseline"
+    },
+    {
+      "group": 16,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 1292836562,
+      "finish_ns": 2425251868,
+      "mode": "baseline"
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 156693688,
+      "finish_ns": 1202500572,
+      "mode": "slim"
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 1267222036,
+      "finish_ns": 2256519883,
+      "mode": "slim"
+    },
+    {
+      "group": 18,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 446901568,
+      "finish_ns": 1594886102,
+      "mode": "slim"
+    },
+    {
+      "group": 18,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2045961462,
+      "finish_ns": 2836707490,
+      "mode": "slim"
+    },
+    {
+      "group": 19,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 186771134,
+      "finish_ns": 1606259863,
+      "mode": "baseline"
+    },
+    {
+      "group": 19,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2032057630,
+      "finish_ns": 2995445352,
+      "mode": "baseline"
+    },
+    {
+      "group": 20,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 181493767,
+      "finish_ns": 2049612651,
+      "mode": "baseline"
+    },
+    {
+      "group": 20,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 5020670653,
+      "mode": "baseline"
+    },
+    {
+      "group": 21,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 139359369,
+      "finish_ns": 1214520448,
+      "mode": "slim"
+    },
+    {
+      "group": 21,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 5015425593,
+      "mode": "slim"
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 133274249,
+      "finish_ns": 1201784419,
+      "mode": "slim"
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4182382175,
+      "finish_ns": 5063171119,
+      "mode": "slim"
+    },
+    {
+      "group": 23,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 128393874,
+      "finish_ns": 1949518635,
+      "mode": "baseline"
+    },
+    {
+      "group": 23,
+      "scenario": "release",
+      "delay": 4,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4175582868,
+      "finish_ns": 5188433362,
+      "mode": "baseline"
+    },
+    {
+      "group": 24,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 160204463,
+      "finish_ns": 1696642384,
+      "mode": "baseline"
+    },
+    {
+      "group": 24,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5026700699,
+      "finish_ns": 5691976681,
+      "mode": "baseline"
+    },
+    {
+      "group": 25,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 236810895,
+      "finish_ns": 1035088963,
+      "mode": "slim"
+    },
+    {
+      "group": 25,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5009613568,
+      "finish_ns": 5668111911,
+      "mode": "slim"
+    }
+  ],
+  "pilot": false,
+  "confirm": true,
+  "modes": {
+    "baseline": {
+      "total": {
+        "carts": 24,
+        "outcomes": {
+          "partial": 16,
+          "committed": 5,
+          "refresh": 3
+        },
+        "abandoned": 0,
+        "orders": 21,
+        "on_time": 20,
+        "in_flight_at_limit": 1,
+        "units": 26,
+        "median_result_s": 2.537216956,
+        "eventual_value": {
+          "2000": 82000,
+          "5000": 130000,
+          "8000": 178000
+        },
+        "on_time_value": {
+          "2000": 80000,
+          "5000": 125000,
+          "8000": 170000
+        }
+      },
+      "arms": {
+        "immediate": {
+          "carts": 12,
+          "outcomes": {
+            "partial": 12
+          },
+          "abandoned": 0,
+          "orders": 12,
+          "on_time": 12,
+          "in_flight_at_limit": 0,
+          "units": 12,
+          "median_result_s": 1.999565643,
+          "eventual_value": {
+            "2000": 24000,
+            "5000": 60000,
+            "8000": 96000
+          },
+          "on_time_value": {
+            "2000": 24000,
+            "5000": 60000,
+            "8000": 96000
+          }
+        },
+        "budget": {
+          "carts": 12,
+          "outcomes": {
+            "partial": 4,
+            "committed": 5,
+            "refresh": 3
+          },
+          "abandoned": 0,
+          "orders": 9,
+          "on_time": 8,
+          "in_flight_at_limit": 1,
+          "units": 14,
+          "median_result_s": 5.1045520075,
+          "eventual_value": {
+            "2000": 58000,
+            "5000": 70000,
+            "8000": 82000
+          },
+          "on_time_value": {
+            "2000": 56000,
+            "5000": 65000,
+            "8000": 74000
+          }
+        }
+      },
+      "partial": {
+        "execution": {
+          "n": 16,
+          "median_s": 1.6787033405,
+          "p90_s": 3.912968231
+        },
+        "median_stage_ms": {
+          "admission": 4.798,
+          "claim": 3.192,
+          "complete": 684.73,
+          "consume": 1.275,
+          "create": 447.394,
+          "eligibility": 1.148,
+          "lines": 12.77,
+          "remove": 177.697
+        },
+        "median_sql_ms": {
+          "admission": 4.432,
+          "claim": 3.028,
+          "complete": 381.7,
+          "consume": 0.981,
+          "create": 236.318,
+          "eligibility": 0.972,
+          "lines": 8.855,
+          "other": 44.639,
+          "remove": 97.787
+        },
+        "median_stage_queries": {
+          "admission": 2.0,
+          "claim": 1.0,
+          "complete": 107.0,
+          "consume": 1.0,
+          "create": 51.0,
+          "eligibility": 1.0,
+          "lines": 4.0,
+          "other": 14.0,
+          "remove": 47.0
+        },
+        "median_thread_cpu_ms": 513.93,
+        "median_query_count": 228.0,
+        "median_total_sql_ms": 1027.493,
+        "postgres_samples": {
+          "Client": 145,
+          "active": 23,
+          "IO": 3,
+          "idle in transaction": 2
+        }
+      },
+      "committed": {
+        "execution": {
+          "n": 5,
+          "median_s": 1.132388646,
+          "p90_s": 2.79179095
+        },
+        "median_stage_ms": {
+          "admission": 11.339,
+          "complete": 945.806,
+          "eligibility": 1.784
+        },
+        "median_sql_ms": {
+          "admission": 11.151,
+          "complete": 684.648,
+          "eligibility": 1.683,
+          "other": 82.606
+        },
+        "median_stage_queries": {
+          "admission": 2,
+          "complete": 107,
+          "eligibility": 1,
+          "other": 14
+        },
+        "median_thread_cpu_ms": 245.186,
+        "median_query_count": 124,
+        "median_total_sql_ms": 775.286,
+        "postgres_samples": {
+          "active": 7,
+          "Client": 37,
+          "IO": 2
+        }
+      },
+      "all_successful": {
+        "n": 21,
+        "median_s": 1.536437921,
+        "p90_s": 2.791832394
+      }
+    },
+    "slim": {
+      "total": {
+        "carts": 24,
+        "outcomes": {
+          "partial": 16,
+          "committed": 5,
+          "refresh": 3
+        },
+        "abandoned": 0,
+        "orders": 21,
+        "on_time": 20,
+        "in_flight_at_limit": 1,
+        "units": 26,
+        "median_result_s": 2.143562856,
+        "eventual_value": {
+          "2000": 82000,
+          "5000": 130000,
+          "8000": 178000
+        },
+        "on_time_value": {
+          "2000": 80000,
+          "5000": 125000,
+          "8000": 170000
+        }
+      },
+      "arms": {
+        "immediate": {
+          "carts": 12,
+          "outcomes": {
+            "partial": 12
+          },
+          "abandoned": 0,
+          "orders": 12,
+          "on_time": 12,
+          "in_flight_at_limit": 0,
+          "units": 12,
+          "median_result_s": 1.4405675225,
+          "eventual_value": {
+            "2000": 24000,
+            "5000": 60000,
+            "8000": 96000
+          },
+          "on_time_value": {
+            "2000": 24000,
+            "5000": 60000,
+            "8000": 96000
+          }
+        },
+        "budget": {
+          "carts": 12,
+          "outcomes": {
+            "partial": 4,
+            "committed": 5,
+            "refresh": 3
+          },
+          "abandoned": 0,
+          "orders": 9,
+          "on_time": 8,
+          "in_flight_at_limit": 1,
+          "units": 14,
+          "median_result_s": 3.9260665415,
+          "eventual_value": {
+            "2000": 58000,
+            "5000": 70000,
+            "8000": 82000
+          },
+          "on_time_value": {
+            "2000": 56000,
+            "5000": 65000,
+            "8000": 74000
+          }
+        }
+      },
+      "partial": {
+        "execution": {
+          "n": 16,
+          "median_s": 1.1078922645,
+          "p90_s": 2.273009379
+        },
+        "median_stage_ms": {
+          "admission": 4.846,
+          "claim": 2.537,
+          "complete": 608.577,
+          "consume": 2.172,
+          "create": 238.805,
+          "eligibility": 1.239,
+          "lines": 10.014,
+          "remove": 92.113
+        },
+        "median_sql_ms": {
+          "admission": 4.685,
+          "claim": 2.404,
+          "complete": 394.872,
+          "consume": 2.048,
+          "create": 121.509,
+          "eligibility": 1.034,
+          "lines": 7.045,
+          "other": 42.984,
+          "remove": 53.161
+        },
+        "median_stage_queries": {
+          "admission": 2.0,
+          "claim": 1.0,
+          "complete": 115.0,
+          "consume": 1.0,
+          "create": 27.0,
+          "eligibility": 1.0,
+          "lines": 4.0,
+          "other": 14.0,
+          "remove": 23.0
+        },
+        "median_thread_cpu_ms": 397.385,
+        "median_query_count": 188.0,
+        "median_total_sql_ms": 662.696,
+        "postgres_samples": {
+          "Client": 102,
+          "idle in transaction": 3,
+          "active": 25,
+          "IO": 3
+        }
+      },
+      "committed": {
+        "execution": {
+          "n": 5,
+          "median_s": 1.193581324,
+          "p90_s": 2.473494084
+        },
+        "median_stage_ms": {
+          "admission": 6.284,
+          "complete": 1012.248,
+          "eligibility": 3.564
+        },
+        "median_sql_ms": {
+          "admission": 6.065,
+          "complete": 600.796,
+          "eligibility": 3.391,
+          "other": 110.055
+        },
+        "median_stage_queries": {
+          "admission": 2,
+          "complete": 107,
+          "eligibility": 1,
+          "other": 14
+        },
+        "median_thread_cpu_ms": 277.757,
+        "median_query_count": 124,
+        "median_total_sql_ms": 677.317,
+        "postgres_samples": {
+          "idle in transaction": 3,
+          "Client": 30,
+          "active": 7,
+          "IO": 1
+        }
+      },
+      "all_successful": {
+        "n": 21,
+        "median_s": 1.14073366,
+        "p90_s": 2.273076637
+      },
+      "paired": {
+        "committed": {
+          "n": 5,
+          "faster": 3,
+          "median_saved_ms": 132.062,
+          "baseline": {
+            "n": 5,
+            "median_s": 1.132415306,
+            "p90_s": 2.791832394
+          },
+          "variant": {
+            "n": 5,
+            "median_s": 1.193663579,
+            "p90_s": 2.473572353
+          }
+        },
+        "partial": {
+          "n": 16,
+          "faster": 11,
+          "median_saved_ms": 504.832,
+          "baseline": {
+            "n": 16,
+            "median_s": 1.678781341,
+            "p90_s": 3.913006493
+          },
+          "variant": {
+            "n": 16,
+            "median_s": 1.1079473695,
+            "p90_s": 2.273076637
+          }
+        },
+        "on_time_value": {
+          "gained": 1,
+          "lost": 1,
+          "equal": 22,
+          "delta": 0
+        }
+      }
+    }
+  },
+  "source": "saleor29-confirm-ef56c7e01c.jsonl"
+}

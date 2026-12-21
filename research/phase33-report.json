@@ -1,0 +1,131 @@
+{
+  "scope": "local zero-total Saleor fixture",
+  "environment": {
+    "debug_disabled": false,
+    "no_host_exposure": true,
+    "no_privileged_containers": true,
+    "api_secret_not_in_environment": false,
+    "images_pinned_by_digest": false,
+    "api_explicit_nonroot": false
+  },
+  "recovery": {
+    "phase": 31,
+    "worker_crashes": 2,
+    "closed_attempts": 3,
+    "openings": 6,
+    "stale_publications_blocked": 1,
+    "rolled_back_disconnects": 1,
+    "recovered_orders": 1,
+    "duplicate_orders": 0,
+    "unauthorized_lookups_denied": 2,
+    "invalid_lookups_denied": 3,
+    "retained": 1,
+    "unsafe_restores": 0,
+    "restricted_commits": 0
+  },
+  "queue": [
+    {
+      "requests": 8000,
+      "outcomes": {
+        "admitted": 7192,
+        "expired": 808
+      },
+      "peak": 4,
+      "duration_s": 5.192867,
+      "p95_wait_ms": 10.1221,
+      "admitted_past_deadline": 0,
+      "capacity_violations": 0
+    },
+    {
+      "requests": 32000,
+      "outcomes": {
+        "busy": 29565,
+        "admitted": 1672,
+        "expired": 763
+      },
+      "peak": 4,
+      "duration_s": 3.1236605,
+      "p95_wait_ms": 28.6805,
+      "admitted_past_deadline": 0,
+      "capacity_violations": 0
+    }
+  ],
+  "workloads": {
+    "30": {
+      "orders": 196,
+      "existing_carts": 182,
+      "retained": 85,
+      "receipts": 227,
+      "openings": 34,
+      "unsafe_restores": 0,
+      "restricted_commits": 0,
+      "concurrent_groups": 24,
+      "control": {
+        "carts": 60,
+        "orders": 44,
+        "peak": 5,
+        "abandoned": 2,
+        "on_time": 13,
+        "in_flight_at_limit": 31,
+        "queue_timeouts": 0,
+        "median_execution_s": 5.8529490725,
+        "on_time_half_value": 75000
+      },
+      "limited": {
+        "carts": 60,
+        "orders": 35,
+        "peak": 2,
+        "abandoned": 15,
+        "on_time": 21,
+        "in_flight_at_limit": 14,
+        "queue_timeouts": 15,
+        "median_execution_s": 2.015423283,
+        "on_time_half_value": 115000
+      }
+    },
+    "32": {
+      "orders": 192,
+      "existing_carts": 280,
+      "retained": 105,
+      "receipts": 225,
+      "openings": 28,
+      "unsafe_restores": 0,
+      "restricted_commits": 0,
+      "concurrent_groups": 18,
+      "control": {
+        "carts": 108,
+        "orders": 81,
+        "peak": 12,
+        "abandoned": 6,
+        "on_time": 10,
+        "in_flight_at_limit": 71,
+        "queue_timeouts": 0,
+        "median_execution_s": 15.600171834,
+        "on_time_half_value": 80000
+      },
+      "limited": {
+        "carts": 108,
+        "orders": 26,
+        "peak": 2,
+        "abandoned": 62,
+        "on_time": 13,
+        "in_flight_at_limit": 13,
+        "queue_timeouts": 61,
+        "median_execution_s": 3.880993154,
+        "on_time_half_value": 100000
+      }
+    }
+  },
+  "production_ready": false,
+  "blockers": [
+    "No authenticated storefront or proof all order paths enforce the fence",
+    "Paid checkout and external side effects untested",
+    "No cross-replica admission bound or production capacity evidence",
+    "No live alert delivery or deployment rollback rehearsal",
+    "debug_disabled",
+    "api_secret_not_in_environment",
+    "images_pinned_by_digest",
+    "api_explicit_nonroot"
+  ],
+  "local_safety_replay_passed": true
+}

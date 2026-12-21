@@ -1,0 +1,678 @@
+{
+  "saved": {
+    "alarm": {
+      "time": 319.225560019,
+      "hold": "shift-4",
+      "window": 10,
+      "direction": "slower",
+      "score": 6.244367061917786
+    },
+    "fresh_holds": 5,
+    "paused": true
+  },
+  "synthetic": {
+    "trials": {
+      "streams": 100,
+      "promoted": 8,
+      "paused_again": 1,
+      "still_active": 7
+    },
+    "stable": [
+      {
+        "time": 1634.886231420234,
+        "keys": [
+          "shift-5",
+          "shift-6",
+          "shift-7",
+          "shift-8",
+          "shift-9",
+          "synthetic-201-0",
+          "synthetic-201-1",
+          "synthetic-201-2",
+          "synthetic-201-3",
+          "synthetic-201-4",
+          "synthetic-201-5",
+          "synthetic-201-6",
+          "synthetic-201-7",
+          "synthetic-201-8",
+          "synthetic-201-9",
+          "synthetic-201-10",
+          "synthetic-201-11",
+          "synthetic-201-12",
+          "synthetic-201-13",
+          "synthetic-201-14",
+          "synthetic-201-15",
+          "synthetic-201-16",
+          "synthetic-201-17",
+          "synthetic-201-18",
+          "synthetic-201-19",
+          "synthetic-201-20",
+          "synthetic-201-21",
+          "synthetic-201-22",
+          "synthetic-201-23",
+          "synthetic-201-24",
+          "synthetic-201-25",
+          "synthetic-201-26",
+          "synthetic-201-27",
+          "synthetic-201-28",
+          "synthetic-201-29",
+          "synthetic-201-30",
+          "synthetic-201-31",
+          "synthetic-201-32",
+          "synthetic-201-33",
+          "synthetic-201-34",
+          "synthetic-201-35",
+          "synthetic-201-36",
+          "synthetic-201-37",
+          "synthetic-201-38",
+          "synthetic-201-39",
+          "synthetic-201-40",
+          "synthetic-201-41",
+          "synthetic-201-42",
+          "synthetic-201-43",
+          "synthetic-201-44",
+          "synthetic-201-45",
+          "synthetic-201-46",
+          "synthetic-201-47",
+          "synthetic-201-48",
+          "synthetic-201-49",
+          "synthetic-201-50",
+          "synthetic-201-51",
+          "synthetic-201-52",
+          "synthetic-201-53",
+          "synthetic-201-54",
+          "synthetic-201-55",
+          "synthetic-201-56",
+          "synthetic-201-57",
+          "synthetic-201-58"
+        ],
+        "result": "frozen",
+        "methods": {
+          "5": "pooled",
+          "10": "pooled",
+          "30": "pooled"
+        }
+      },
+      {
+        "time": 2929.6877344930676,
+        "keys": [
+          "synthetic-202-0",
+          "synthetic-202-1",
+          "synthetic-202-2",
+          "synthetic-202-3",
+          "synthetic-202-4",
+          "synthetic-202-5",
+          "synthetic-202-6",
+          "synthetic-202-7",
+          "synthetic-202-8",
+          "synthetic-202-9",
+          "synthetic-202-10",
+          "synthetic-202-11",
+          "synthetic-202-12",
+          "synthetic-202-13",
+          "synthetic-202-14",
+          "synthetic-202-15",
+          "synthetic-202-16",
+          "synthetic-202-17",
+          "synthetic-202-18",
+          "synthetic-202-19",
+          "synthetic-202-20",
+          "synthetic-202-21",
+          "synthetic-202-22",
+          "synthetic-202-23",
+          "synthetic-202-24",
+          "synthetic-202-25",
+          "synthetic-202-26",
+          "synthetic-202-27",
+          "synthetic-202-28",
+          "synthetic-202-29",
+          "synthetic-202-30",
+          "synthetic-202-31",
+          "synthetic-202-32",
+          "synthetic-202-33",
+          "synthetic-202-34",
+          "synthetic-202-35",
+          "synthetic-202-36",
+          "synthetic-202-37",
+          "synthetic-202-38",
+          "synthetic-202-39",
+          "synthetic-202-40",
+          "synthetic-202-41",
+          "synthetic-202-42",
+          "synthetic-202-43",
+          "synthetic-202-44",
+          "synthetic-202-45",
+          "synthetic-202-46",
+          "synthetic-202-47",
+          "synthetic-202-48",
+          "synthetic-202-49",
+          "synthetic-202-50",
+          "synthetic-202-51",
+          "synthetic-202-52",
+          "synthetic-202-53",
+          "synthetic-202-54",
+          "synthetic-202-55",
+          "synthetic-202-56",
+          "synthetic-202-57",
+          "synthetic-202-58",
+          "synthetic-202-59",
+          "synthetic-202-60",
+          "synthetic-202-61",
+          "synthetic-202-62",
+          "synthetic-202-63"
+        ],
+        "result": "promoted",
+        "checks": [
+          {
+            "half": 1,
+            "listing": "A",
+            "holds": 16,
+            "passed": true,
+            "before": {
+              "brier": {
+                "5": 0.87890625,
+                "10": 0.9245562130177515,
+                "30": 0.0014792899408284004
+              },
+              "cases": 144,
+              "ranked": 128,
+              "regret": 352000
+            },
+            "after": {
+              "brier": {
+                "5": 0.0009182736455463729,
+                "10": 0.002066115702479339,
+                "30": 0.0009182736455463712
+              },
+              "cases": 144,
+              "ranked": 144,
+              "regret": 0
+            }
+          },
+          {
+            "half": 1,
+            "listing": "B",
+            "holds": 16,
+            "passed": true,
+            "before": {
+              "brier": {
+                "5": 0.0625,
+                "10": 0.9245562130177515,
+                "30": 0.0014792899408284004
+              },
+              "cases": 144,
+              "ranked": 112,
+              "regret": 240000
+            },
+            "after": {
+              "brier": {
+                "5": 0.0009182736455463729,
+                "10": 0.002066115702479339,
+                "30": 0.0009182736455463712
+              },
+              "cases": 144,
+              "ranked": 144,
+              "regret": 0
+            }
+          },
+          {
+            "half": 2,
+            "listing": "A",
+            "holds": 16,
+            "passed": true,
+            "before": {
+              "brier": {
+                "5": 0.87890625,
+                "10": 0.9245562130177515,
+                "30": 0.0014792899408284004
+              },
+              "cases": 144,
+              "ranked": 128,
+              "regret": 352000
+            },
+            "after": {
+              "brier": {
+                "5": 0.0009182736455463729,
+                "10": 0.002066115702479339,
+                "30": 0.0009182736455463712
+              },
+              "cases": 144,
+              "ranked": 144,
+              "regret": 0
+            }
+          },
+          {
+            "half": 2,
+            "listing": "B",
+            "holds": 16,
+            "passed": true,
+            "before": {
+              "brier": {
+                "5": 0.0625,
+                "10": 0.9245562130177515,
+                "30": 0.0014792899408284004
+              },
+              "cases": 144,
+              "ranked": 112,
+              "regret": 240000
+            },
+            "after": {
+              "brier": {
+                "5": 0.0009182736455463729,
+                "10": 0.002066115702479339,
+                "30": 0.0009182736455463712
+              },
+              "cases": 144,
+              "ranked": 144,
+              "regret": 0
+            }
+          }
+        ],
+        "shadow_alarm": null,
+        "previous_alarm": {
+          "time": 319.225560019,
+          "hold": "shift-4",
+          "window": 10,
+          "direction": "slower",
+          "score": 6.244367061917786
+        }
+      }
+    ],
+    "followup": {
+      "before": {
+        "brier": {
+          "5": 0.46484375,
+          "10": 0.8957100591715976,
+          "30": 0.015902366863905323
+        },
+        "cases": 576,
+        "ranked": 480,
+        "regret": 1164000
+      },
+      "after": {
+        "brier": {
+          "5": 0.030274334251606982,
+          "10": 0.03047520661157025,
+          "30": 0.015596303948576676
+        },
+        "cases": 576,
+        "ranked": 576,
+        "regret": 75000
+      }
+    },
+    "uniform_alarm": {
+      "time": 3752.4222480224594,
+      "hold": "synthetic-203-40",
+      "window": 10,
+      "direction": "slower",
+      "score": 4.634898789142162
+    },
+    "mixed_rejection": {
+      "time": 2883.670106040404,
+      "keys": [
+        "synthetic-202-0",
+        "synthetic-202-1",
+        "synthetic-202-2",
+        "synthetic-202-3",
+        "synthetic-202-4",
+        "synthetic-202-5",
+        "synthetic-202-6",
+        "synthetic-202-7",
+        "synthetic-202-8",
+        "synthetic-202-9",
+        "synthetic-202-10",
+        "synthetic-202-11",
+        "synthetic-202-12",
+        "synthetic-202-13",
+        "synthetic-202-14",
+        "synthetic-202-15",
+        "synthetic-202-16",
+        "synthetic-202-17",
+        "synthetic-202-18",
+        "synthetic-202-19",
+        "synthetic-202-20",
+        "synthetic-202-21",
+        "synthetic-202-22",
+        "synthetic-202-23",
+        "synthetic-202-24",
+        "synthetic-202-25",
+        "synthetic-202-26",
+        "synthetic-202-27",
+        "synthetic-202-28",
+        "synthetic-202-29",
+        "synthetic-202-30",
+        "synthetic-202-31",
+        "synthetic-202-32",
+        "synthetic-202-33",
+        "synthetic-202-34",
+        "synthetic-202-35",
+        "synthetic-202-36",
+        "synthetic-202-37",
+        "synthetic-202-38",
+        "synthetic-202-39",
+        "synthetic-202-40",
+        "synthetic-202-41",
+        "synthetic-202-42",
+        "synthetic-202-43",
+        "synthetic-202-44",
+        "synthetic-202-45",
+        "synthetic-202-46",
+        "synthetic-202-47",
+        "synthetic-202-48",
+        "synthetic-202-49",
+        "synthetic-202-50",
+        "synthetic-202-51",
+        "synthetic-202-52",
+        "synthetic-202-53",
+        "synthetic-202-54",
+        "synthetic-202-55",
+        "synthetic-202-56",
+        "synthetic-202-57",
+        "synthetic-202-58",
+        "synthetic-202-59",
+        "synthetic-202-60",
+        "synthetic-202-61",
+        "synthetic-202-62",
+        "synthetic-202-63"
+      ],
+      "result": "rejected",
+      "checks": [
+        {
+          "half": 1,
+          "listing": "A",
+          "holds": 16,
+          "passed": false,
+          "before": {
+            "brier": {
+              "5": 0.82421875,
+              "10": 0.8668639053254438,
+              "30": 0.05917159763313609
+            },
+            "cases": 144,
+            "ranked": 128,
+            "regret": 345000
+          },
+          "after": {
+            "brier": {
+              "5": 0.05963039485766759,
+              "10": 0.05888429752066116,
+              "30": 0.05963039485766759
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 45000
+          }
+        },
+        {
+          "half": 1,
+          "listing": "B",
+          "holds": 16,
+          "passed": true,
+          "before": {
+            "brier": {
+              "5": 0.0625,
+              "10": 0.9245562130177515,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 112,
+            "regret": 240000
+          },
+          "after": {
+            "brier": {
+              "5": 0.0009182736455463729,
+              "10": 0.002066115702479339,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 0
+          }
+        },
+        {
+          "half": 2,
+          "listing": "A",
+          "holds": 16,
+          "passed": true,
+          "before": {
+            "brier": {
+              "5": 0.87890625,
+              "10": 0.9245562130177515,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 128,
+            "regret": 352000
+          },
+          "after": {
+            "brier": {
+              "5": 0.0009182736455463729,
+              "10": 0.002066115702479339,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 0
+          }
+        },
+        {
+          "half": 2,
+          "listing": "B",
+          "holds": 16,
+          "passed": true,
+          "before": {
+            "brier": {
+              "5": 0.09375,
+              "10": 0.8668639053254438,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 112,
+            "regret": 227000
+          },
+          "after": {
+            "brier": {
+              "5": 0.05963039485766759,
+              "10": 0.05888429752066116,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 30000
+          }
+        }
+      ],
+      "shadow_alarm": null
+    },
+    "subsequent_alarm": {
+      "time": 4236.381940834274,
+      "hold": "synthetic-204-1",
+      "window": 5,
+      "direction": "faster",
+      "score": 5.081992232878088
+    },
+    "reversal": {
+      "time": 2719.7058225752253,
+      "keys": [
+        "synthetic-202-0",
+        "synthetic-202-1",
+        "synthetic-202-2",
+        "synthetic-202-3",
+        "synthetic-202-4",
+        "synthetic-202-5",
+        "synthetic-202-6",
+        "synthetic-202-7",
+        "synthetic-202-8",
+        "synthetic-202-9",
+        "synthetic-202-10",
+        "synthetic-202-11",
+        "synthetic-202-12",
+        "synthetic-202-13",
+        "synthetic-202-14",
+        "synthetic-202-15",
+        "synthetic-202-16",
+        "synthetic-202-17",
+        "synthetic-202-18",
+        "synthetic-202-19",
+        "synthetic-202-20",
+        "synthetic-202-21",
+        "synthetic-202-22",
+        "synthetic-202-23",
+        "synthetic-202-24",
+        "synthetic-202-25",
+        "synthetic-202-26",
+        "synthetic-202-27",
+        "synthetic-202-28",
+        "synthetic-202-29",
+        "synthetic-202-30",
+        "synthetic-202-31",
+        "synthetic-202-32",
+        "synthetic-202-33",
+        "synthetic-202-34",
+        "synthetic-202-35",
+        "synthetic-202-36",
+        "synthetic-202-37",
+        "synthetic-202-38",
+        "synthetic-202-39",
+        "synthetic-202-40",
+        "synthetic-202-41",
+        "synthetic-202-42",
+        "synthetic-202-43",
+        "synthetic-202-44",
+        "synthetic-202-45",
+        "synthetic-202-46",
+        "synthetic-202-47",
+        "synthetic-202-48",
+        "synthetic-202-49",
+        "synthetic-202-50",
+        "synthetic-202-51",
+        "synthetic-205-0",
+        "synthetic-205-1",
+        "synthetic-205-2",
+        "synthetic-205-3",
+        "synthetic-205-4",
+        "synthetic-205-5",
+        "synthetic-205-6",
+        "synthetic-205-7",
+        "synthetic-205-8",
+        "synthetic-205-9",
+        "synthetic-205-10",
+        "synthetic-205-11"
+      ],
+      "result": "rejected",
+      "checks": [
+        {
+          "half": 1,
+          "listing": "A",
+          "holds": 16,
+          "passed": true,
+          "before": {
+            "brier": {
+              "5": 0.87890625,
+              "10": 0.9245562130177515,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 128,
+            "regret": 352000
+          },
+          "after": {
+            "brier": {
+              "5": 0.0009182736455463729,
+              "10": 0.002066115702479339,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 0
+          }
+        },
+        {
+          "half": 1,
+          "listing": "B",
+          "holds": 16,
+          "passed": true,
+          "before": {
+            "brier": {
+              "5": 0.0625,
+              "10": 0.9245562130177515,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 112,
+            "regret": 240000
+          },
+          "after": {
+            "brier": {
+              "5": 0.0009182736455463729,
+              "10": 0.002066115702479339,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 0
+          }
+        },
+        {
+          "half": 2,
+          "listing": "A",
+          "holds": 16,
+          "passed": false,
+          "before": {
+            "brier": {
+              "5": 0.55078125,
+              "10": 0.5784023668639053,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 128,
+            "regret": 220000
+          },
+          "after": {
+            "brier": {
+              "5": 0.35319100091827366,
+              "10": 0.34297520661157027,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 180000
+          }
+        },
+        {
+          "half": 2,
+          "listing": "B",
+          "holds": 16,
+          "passed": false,
+          "before": {
+            "brier": {
+              "5": 0.25,
+              "10": 0.5784023668639053,
+              "30": 0.0014792899408284004
+            },
+            "cases": 144,
+            "ranked": 112,
+            "regret": 162000
+          },
+          "after": {
+            "brier": {
+              "5": 0.35319100091827366,
+              "10": 0.34297520661157027,
+              "30": 0.0009182736455463712
+            },
+            "cases": 144,
+            "ranked": 144,
+            "regret": 180000
+          }
+        }
+      ],
+      "shadow_alarm": {
+        "time": 2686.048403514185,
+        "hold": "synthetic-205-1",
+        "window": 5,
+        "direction": "faster",
+        "score": 5.081992232878088
+      }
+    }
+  }
+}

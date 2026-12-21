@@ -1,0 +1,1328 @@
+{
+  "image": "sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056",
+  "existing_carts": 116,
+  "concurrent_groups": 27,
+  "background": {
+    "committed": 77,
+    "stale": 16,
+    "closed": 290
+  },
+  "orders": 169,
+  "receipts": 197,
+  "zero_price_lines": 197,
+  "openings": 34,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "retained": 64,
+  "consents": {
+    "used": 64,
+    "ready": 3
+  },
+  "timed": {
+    "cart0": {
+      "carts": 27,
+      "outcomes": {
+        "partial": 27
+      },
+      "abandoned": 0,
+      "orders": 27,
+      "on_time": 13,
+      "in_flight_at_limit": 14,
+      "units": 27,
+      "median_result_s": 6.28353418,
+      "eventual_value": {
+        "2000": 54000,
+        "5000": 135000,
+        "8000": 216000
+      },
+      "on_time_value": {
+        "2000": 26000,
+        "5000": 65000,
+        "8000": 104000
+      }
+    },
+    "cart1": {
+      "carts": 27,
+      "outcomes": {
+        "committed": 9,
+        "refresh": 4,
+        "partial": 13,
+        "abandoned": 1
+      },
+      "abandoned": 1,
+      "orders": 22,
+      "on_time": 7,
+      "in_flight_at_limit": 15,
+      "units": 31,
+      "median_result_s": 7.416734599,
+      "eventual_value": {
+        "2000": 116000,
+        "5000": 155000,
+        "8000": 194000
+      },
+      "on_time_value": {
+        "2000": 70000,
+        "5000": 70000,
+        "8000": 70000
+      }
+    }
+  },
+  "by_limit": {
+    "3": {
+      "cart0": {
+        "carts": 9,
+        "outcomes": {
+          "partial": 9
+        },
+        "abandoned": 0,
+        "orders": 9,
+        "on_time": 1,
+        "in_flight_at_limit": 8,
+        "units": 9,
+        "median_result_s": 6.28353418,
+        "eventual_value": {
+          "2000": 18000,
+          "5000": 45000,
+          "8000": 72000
+        },
+        "on_time_value": {
+          "2000": 2000,
+          "5000": 5000,
+          "8000": 8000
+        }
+      },
+      "cart1": {
+        "carts": 9,
+        "outcomes": {
+          "partial": 8,
+          "refresh": 1
+        },
+        "abandoned": 0,
+        "orders": 8,
+        "on_time": 0,
+        "in_flight_at_limit": 8,
+        "units": 8,
+        "median_result_s": 6.417413068,
+        "eventual_value": {
+          "2000": 16000,
+          "5000": 40000,
+          "8000": 64000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      }
+    },
+    "6": {
+      "cart0": {
+        "carts": 9,
+        "outcomes": {
+          "partial": 9
+        },
+        "abandoned": 0,
+        "orders": 9,
+        "on_time": 5,
+        "in_flight_at_limit": 4,
+        "units": 9,
+        "median_result_s": 5.230051089,
+        "eventual_value": {
+          "2000": 18000,
+          "5000": 45000,
+          "8000": 72000
+        },
+        "on_time_value": {
+          "2000": 10000,
+          "5000": 25000,
+          "8000": 40000
+        }
+      },
+      "cart1": {
+        "carts": 9,
+        "outcomes": {
+          "refresh": 3,
+          "partial": 2,
+          "abandoned": 1,
+          "committed": 3
+        },
+        "abandoned": 1,
+        "orders": 5,
+        "on_time": 1,
+        "in_flight_at_limit": 4,
+        "units": 8,
+        "median_result_s": 7.416734599,
+        "eventual_value": {
+          "2000": 34000,
+          "5000": 40000,
+          "8000": 46000
+        },
+        "on_time_value": {
+          "2000": 10000,
+          "5000": 10000,
+          "8000": 10000
+        }
+      }
+    },
+    "10": {
+      "cart0": {
+        "carts": 9,
+        "outcomes": {
+          "partial": 9
+        },
+        "abandoned": 0,
+        "orders": 9,
+        "on_time": 7,
+        "in_flight_at_limit": 2,
+        "units": 9,
+        "median_result_s": 6.408551903,
+        "eventual_value": {
+          "2000": 18000,
+          "5000": 45000,
+          "8000": 72000
+        },
+        "on_time_value": {
+          "2000": 14000,
+          "5000": 35000,
+          "8000": 56000
+        }
+      },
+      "cart1": {
+        "carts": 9,
+        "outcomes": {
+          "committed": 6,
+          "partial": 3
+        },
+        "abandoned": 0,
+        "orders": 9,
+        "on_time": 6,
+        "in_flight_at_limit": 3,
+        "units": 15,
+        "median_result_s": 8.616721684,
+        "eventual_value": {
+          "2000": 66000,
+          "5000": 75000,
+          "8000": 84000
+        },
+        "on_time_value": {
+          "2000": 60000,
+          "5000": 60000,
+          "8000": 60000
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 744350419,
+      "finish_ns": 5675739860,
+      "mode": "tuned",
+      "received_ns": 5763541749,
+      "gc_overlap_ns": 38175091
+    },
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4669342722,
+      "finish_ns": 9026113344,
+      "mode": "tuned",
+      "received_ns": 9066634829,
+      "gc_overlap_ns": 85622563
+    },
+    {
+      "group": 3,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2142501927,
+      "finish_ns": 6408551903,
+      "mode": "joined",
+      "received_ns": 6496053964,
+      "gc_overlap_ns": 87378466
+    },
+    {
+      "group": 3,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 5969198613,
+      "finish_ns": 7648691256,
+      "mode": "joined",
+      "received_ns": 7659341987,
+      "gc_overlap_ns": 15201866
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 449625887,
+      "finish_ns": 2457513109,
+      "mode": "threads",
+      "received_ns": 2576126944,
+      "gc_overlap_ns": 13969516
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4059526546,
+      "finish_ns": 5353975624,
+      "mode": "threads",
+      "received_ns": 5376412990,
+      "gc_overlap_ns": 14053611
+    },
+    {
+      "group": 5,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 274628420,
+      "finish_ns": 4122102903,
+      "mode": "threads",
+      "received_ns": 4171630810,
+      "gc_overlap_ns": 27215242
+    },
+    {
+      "group": 5,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 5268043177,
+      "mode": "threads",
+      "received_ns": 5340804655
+    },
+    {
+      "group": 6,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 590783931,
+      "finish_ns": 5230051089,
+      "mode": "tuned",
+      "received_ns": 5283540915,
+      "gc_overlap_ns": 45877723
+    },
+    {
+      "group": 6,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 5216457229,
+      "mode": "tuned",
+      "received_ns": 5251776095
+    },
+    {
+      "group": 7,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 726669468,
+      "finish_ns": 4610642373,
+      "mode": "joined",
+      "received_ns": 4641545540,
+      "gc_overlap_ns": 73587956
+    },
+    {
+      "group": 7,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 5100355407,
+      "mode": "joined",
+      "received_ns": 5122126774
+    },
+    {
+      "group": 8,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2651738480,
+      "finish_ns": 9803849523,
+      "mode": "joined",
+      "received_ns": 10012382732,
+      "gc_overlap_ns": 240560811
+    },
+    {
+      "group": 8,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8439770593,
+      "finish_ns": 12682118183,
+      "mode": "joined",
+      "received_ns": 12719473023,
+      "gc_overlap_ns": 50271535
+    },
+    {
+      "group": 9,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 688936903,
+      "finish_ns": 5810755850,
+      "mode": "threads",
+      "received_ns": 5834758677,
+      "gc_overlap_ns": 37878025
+    },
+    {
+      "group": 9,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8526594002,
+      "finish_ns": 12248369279,
+      "mode": "threads",
+      "received_ns": 12260099239,
+      "gc_overlap_ns": 34609017
+    },
+    {
+      "group": 10,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 678216091,
+      "finish_ns": 10168444823,
+      "mode": "tuned",
+      "received_ns": 10200936192,
+      "gc_overlap_ns": 151026420
+    },
+    {
+      "group": 10,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8605654576,
+      "finish_ns": 13046349582,
+      "mode": "tuned",
+      "received_ns": 13116080019,
+      "gc_overlap_ns": 26215932
+    },
+    {
+      "group": 11,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1270452019,
+      "finish_ns": 4381504591,
+      "mode": "tuned",
+      "received_ns": 4427151978,
+      "gc_overlap_ns": 74432930
+    },
+    {
+      "group": 11,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5139791787,
+      "finish_ns": 9070192462,
+      "mode": "tuned",
+      "received_ns": 9133154232,
+      "gc_overlap_ns": 25628280
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2039511066,
+      "finish_ns": 8139884040,
+      "mode": "joined",
+      "received_ns": 8271225108,
+      "gc_overlap_ns": 109531153
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5081914849,
+      "finish_ns": 9464768885,
+      "mode": "joined",
+      "received_ns": 9484370535,
+      "gc_overlap_ns": 61428095
+    },
+    {
+      "group": 13,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 784495367,
+      "finish_ns": 24895770590,
+      "mode": "threads",
+      "received_ns": 24957387740,
+      "gc_overlap_ns": 17375498044
+    },
+    {
+      "group": 13,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 17319736605,
+      "mode": "threads",
+      "received_ns": 18325321705,
+      "expired_before_decision": true,
+      "expired_before_first_return": false
+    },
+    {
+      "group": 14,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1084774186,
+      "finish_ns": 7620791746,
+      "mode": "threads",
+      "received_ns": 7653312000,
+      "gc_overlap_ns": 217172174
+    },
+    {
+      "group": 14,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 2314623198,
+      "finish_ns": 7416734599,
+      "mode": "threads",
+      "received_ns": 7437516320,
+      "gc_overlap_ns": 88162127
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 331414318,
+      "finish_ns": 3119461393,
+      "mode": "tuned",
+      "received_ns": 3181429892,
+      "gc_overlap_ns": 68152652
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 1580889361,
+      "finish_ns": 3788583668,
+      "mode": "tuned",
+      "received_ns": 3805069593,
+      "gc_overlap_ns": 62678616
+    },
+    {
+      "group": 16,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1157578182,
+      "finish_ns": 12823434995,
+      "mode": "joined",
+      "received_ns": 13150695103,
+      "gc_overlap_ns": 426515084
+    },
+    {
+      "group": 16,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 6,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 2533400404,
+      "finish_ns": 12773116889,
+      "mode": "joined",
+      "received_ns": 13008861335,
+      "gc_overlap_ns": 368387037
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2723780560,
+      "finish_ns": 10967359593,
+      "mode": "joined",
+      "received_ns": 11125227350,
+      "gc_overlap_ns": 217044725
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2699829468,
+      "finish_ns": 11444447004,
+      "mode": "joined",
+      "received_ns": 11481110629,
+      "gc_overlap_ns": 224691388
+    },
+    {
+      "group": 18,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1374380859,
+      "finish_ns": 6941905705,
+      "mode": "threads",
+      "received_ns": 7207223379,
+      "gc_overlap_ns": 86130789
+    },
+    {
+      "group": 18,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2234575708,
+      "finish_ns": 6507588970,
+      "mode": "threads",
+      "received_ns": 6702369332,
+      "gc_overlap_ns": 79417867
+    },
+    {
+      "group": 19,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 541895488,
+      "finish_ns": 5838352125,
+      "mode": "tuned",
+      "received_ns": 5949819940,
+      "gc_overlap_ns": 57672096
+    },
+    {
+      "group": 19,
+      "scenario": "release",
+      "delay": 3.5,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2087135361,
+      "finish_ns": 6474431307,
+      "mode": "tuned",
+      "received_ns": 6539092274,
+      "gc_overlap_ns": 54206738
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1467730674,
+      "finish_ns": 11457529265,
+      "mode": "tuned",
+      "received_ns": 11567170285,
+      "gc_overlap_ns": 176205670
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2700926583,
+      "finish_ns": 11495660943,
+      "mode": "tuned",
+      "received_ns": 11673412499,
+      "gc_overlap_ns": 116197871
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1376558755,
+      "finish_ns": 6243191717,
+      "mode": "joined",
+      "received_ns": 6281993344,
+      "gc_overlap_ns": 208152735
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2035364664,
+      "finish_ns": 6417413068,
+      "mode": "joined",
+      "received_ns": 6426125374,
+      "gc_overlap_ns": 201531237
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 779653813,
+      "finish_ns": 9989007295,
+      "mode": "threads",
+      "received_ns": 10054099500,
+      "gc_overlap_ns": 4290725953
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 2075631977,
+      "mode": "threads",
+      "received_ns": 2167802567
+    },
+    {
+      "group": 23,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 981579283,
+      "finish_ns": 5764278970,
+      "mode": "threads",
+      "received_ns": 5801221003,
+      "gc_overlap_ns": 55475674
+    },
+    {
+      "group": 23,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2256140083,
+      "finish_ns": 5964573243,
+      "mode": "threads",
+      "received_ns": 5981199930,
+      "gc_overlap_ns": 44795362
+    },
+    {
+      "group": 24,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1282173722,
+      "finish_ns": 6283534180,
+      "mode": "tuned",
+      "received_ns": 6315833405,
+      "gc_overlap_ns": 100327889
+    },
+    {
+      "group": 24,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2196253361,
+      "finish_ns": 6286731040,
+      "mode": "tuned",
+      "received_ns": 6334998197,
+      "gc_overlap_ns": 91451661
+    },
+    {
+      "group": 25,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 398603065,
+      "finish_ns": 2818958534,
+      "mode": "joined",
+      "received_ns": 2895313877,
+      "gc_overlap_ns": 32490805
+    },
+    {
+      "group": 25,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "cart1",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2063759471,
+      "finish_ns": 3753938550,
+      "mode": "joined",
+      "received_ns": 3801953846,
+      "gc_overlap_ns": 21117336
+    },
+    {
+      "group": 26,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1770609568,
+      "finish_ns": 8485819259,
+      "mode": "joined",
+      "received_ns": 8690038472,
+      "gc_overlap_ns": 132103500
+    },
+    {
+      "group": 26,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3156546053,
+      "finish_ns": 8616721684,
+      "mode": "joined",
+      "received_ns": 8743377112,
+      "gc_overlap_ns": 119174939
+    },
+    {
+      "group": 27,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1039951915,
+      "finish_ns": 4839164958,
+      "mode": "threads",
+      "received_ns": 4854409365,
+      "gc_overlap_ns": 86470005
+    },
+    {
+      "group": 27,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 2457645062,
+      "finish_ns": 7365831557,
+      "mode": "threads",
+      "received_ns": 7377623852,
+      "gc_overlap_ns": 128036630
+    },
+    {
+      "group": 28,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "cart0",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2892062615,
+      "finish_ns": 10182059955,
+      "mode": "tuned",
+      "received_ns": 10228092914,
+      "gc_overlap_ns": 87543725
+    },
+    {
+      "group": 28,
+      "scenario": "release",
+      "delay": 1,
+      "limit_s": 10,
+      "arm": "cart1",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4103457062,
+      "finish_ns": 8162340741,
+      "mode": "tuned",
+      "received_ns": 8330540791,
+      "gc_overlap_ns": 63275636
+    }
+  ],
+  "phase": 37,
+  "repeat": true,
+  "forced_cleanup": false,
+  "comparison": {
+    "threads": {
+      "checkout": {
+        "carts": 18,
+        "outcomes": {
+          "partial": 12,
+          "committed": 3,
+          "refresh": 2,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 15,
+        "on_time": 6,
+        "in_flight_at_limit": 9,
+        "units": 18,
+        "median_result_s": 6.2360811065,
+        "eventual_value": {
+          "2000": 54000,
+          "5000": 90000,
+          "8000": 126000
+        },
+        "on_time_value": {
+          "2000": 28000,
+          "5000": 40000,
+          "8000": 52000
+        }
+      },
+      "delivered": {
+        "carts": 18,
+        "outcomes": {
+          "partial": 12,
+          "committed": 3,
+          "refresh": 2,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 15,
+        "on_time": 6,
+        "in_flight_at_limit": 9,
+        "units": 18,
+        "median_result_s": 6.341784631,
+        "eventual_value": {
+          "2000": 54000,
+          "5000": 90000,
+          "8000": 126000
+        },
+        "on_time_value": {
+          "2000": 28000,
+          "5000": 40000,
+          "8000": 52000
+        }
+      },
+      "execution": {
+        "n": 15,
+        "median_s": 4.782699687,
+        "p90_s": 9.209353482
+      },
+      "through_delivery": {
+        "n": 15,
+        "median_s": 4.81964172,
+        "p90_s": 9.274445687
+      },
+      "by_result": {
+        "committed": {
+          "n": 3,
+          "median_s": 4.91997879,
+          "p90_s": 5.122893122
+        },
+        "partial": {
+          "n": 12,
+          "median_s": 4.643717672,
+          "p90_s": 9.274445687
+        }
+      },
+      "group_cycle": {
+        "n": 9,
+        "median_s": 10.23520666,
+        "p90_s": 25.605454198
+      },
+      "expired_before_decision": 1,
+      "expired_before_first_return": 0,
+      "collections": 542,
+      "automatic_ms": 22718.609576,
+      "cleanup_ms": 0.0,
+      "max_observed_rss_kib": 340472,
+      "slowest": [
+        {
+          "group": 22,
+          "result": "partial",
+          "scenario": "release",
+          "execution_ms": 9209.353482,
+          "overlap_ms": 4290.725953
+        },
+        {
+          "group": 13,
+          "result": "partial",
+          "scenario": "hold",
+          "execution_ms": 24111.275223,
+          "overlap_ms": 17375.498044
+        }
+      ]
+    },
+    "joined": {
+      "checkout": {
+        "carts": 18,
+        "outcomes": {
+          "partial": 14,
+          "committed": 3,
+          "refresh": 1
+        },
+        "abandoned": 0,
+        "orders": 17,
+        "on_time": 7,
+        "in_flight_at_limit": 10,
+        "units": 20,
+        "median_result_s": 8.3128516495,
+        "eventual_value": {
+          "2000": 58000,
+          "5000": 100000,
+          "8000": 142000
+        },
+        "on_time_value": {
+          "2000": 30000,
+          "5000": 45000,
+          "8000": 60000
+        }
+      },
+      "delivered": {
+        "carts": 18,
+        "outcomes": {
+          "partial": 14,
+          "committed": 3,
+          "refresh": 1
+        },
+        "abandoned": 0,
+        "orders": 17,
+        "on_time": 6,
+        "in_flight_at_limit": 11,
+        "units": 20,
+        "median_result_s": 8.48063179,
+        "eventual_value": {
+          "2000": 58000,
+          "5000": 100000,
+          "8000": 142000
+        },
+        "on_time_value": {
+          "2000": 28000,
+          "5000": 40000,
+          "8000": 52000
+        }
+      },
+      "execution": {
+        "n": 17,
+        "median_s": 4.866632962,
+        "p90_s": 10.239716485
+      },
+      "through_delivery": {
+        "n": 17,
+        "median_s": 4.905434589,
+        "p90_s": 10.475460931
+      },
+      "by_result": {
+        "committed": {
+          "n": 3,
+          "median_s": 5.586831059,
+          "p90_s": 10.475460931
+        },
+        "partial": {
+          "n": 14,
+          "median_s": 4.6539451375,
+          "p90_s": 8.781281161
+        }
+      },
+      "group_cycle": {
+        "n": 9,
+        "median_s": 10.7169912,
+        "p90_s": 14.045744299
+      },
+      "expired_before_decision": 0,
+      "expired_before_first_return": 0,
+      "collections": 556,
+      "automatic_ms": 2454.882261,
+      "cleanup_ms": 0.0,
+      "max_observed_rss_kib": 339308,
+      "slowest": [
+        {
+          "group": 16,
+          "result": "committed",
+          "scenario": "release",
+          "execution_ms": 10239.716485,
+          "overlap_ms": 368.387037
+        },
+        {
+          "group": 16,
+          "result": "partial",
+          "scenario": "release",
+          "execution_ms": 11665.856813,
+          "overlap_ms": 426.515084
+        }
+      ]
+    },
+    "tuned": {
+      "checkout": {
+        "carts": 18,
+        "outcomes": {
+          "partial": 14,
+          "committed": 3,
+          "refresh": 1
+        },
+        "abandoned": 0,
+        "orders": 17,
+        "on_time": 7,
+        "in_flight_at_limit": 10,
+        "units": 20,
+        "median_result_s": 6.3805811735,
+        "eventual_value": {
+          "2000": 58000,
+          "5000": 100000,
+          "8000": 142000
+        },
+        "on_time_value": {
+          "2000": 38000,
+          "5000": 50000,
+          "8000": 62000
+        }
+      },
+      "delivered": {
+        "carts": 18,
+        "outcomes": {
+          "partial": 14,
+          "committed": 3,
+          "refresh": 1
+        },
+        "abandoned": 0,
+        "orders": 17,
+        "on_time": 7,
+        "in_flight_at_limit": 10,
+        "units": 20,
+        "median_result_s": 6.4370452355,
+        "eventual_value": {
+          "2000": 58000,
+          "5000": 100000,
+          "8000": 142000
+        },
+        "on_time_value": {
+          "2000": 38000,
+          "5000": 50000,
+          "8000": 62000
+        }
+      },
+      "execution": {
+        "n": 17,
+        "median_s": 4.440695006,
+        "p90_s": 9.490228732
+      },
+      "through_delivery": {
+        "n": 17,
+        "median_s": 4.510425443,
+        "p90_s": 9.522720101
+      },
+      "by_result": {
+        "committed": {
+          "n": 3,
+          "median_s": 4.227083729,
+          "p90_s": 4.397292107
+        },
+        "partial": {
+          "n": 14,
+          "median_s": 4.855974157,
+          "p90_s": 9.522720101
+        }
+      },
+      "group_cycle": {
+        "n": 9,
+        "median_s": 10.587560624,
+        "p90_s": 13.565420192
+      },
+      "expired_before_decision": 0,
+      "expired_before_first_return": 0,
+      "collections": 80,
+      "automatic_ms": 1278.967079,
+      "cleanup_ms": 0.0,
+      "max_observed_rss_kib": 341616,
+      "slowest": [
+        {
+          "group": 10,
+          "result": "partial",
+          "scenario": "hold",
+          "execution_ms": 9490.228732,
+          "overlap_ms": 151.02642
+        },
+        {
+          "group": 20,
+          "result": "partial",
+          "scenario": "release",
+          "execution_ms": 9989.798591,
+          "overlap_ms": 176.20567
+        }
+      ]
+    }
+  },
+  "checks": {
+    "threads": {
+      "p90": false,
+      "median": true,
+      "delivery_p90": false,
+      "delivery_median": true,
+      "abandonment": true,
+      "orders": true,
+      "on_time": true,
+      "value": true
+    },
+    "joined": {
+      "p90": true,
+      "median": true,
+      "delivery_p90": true,
+      "delivery_median": true,
+      "abandonment": true,
+      "orders": true,
+      "on_time": true,
+      "value": true
+    }
+  },
+  "paired": {
+    "threads": {
+      "n": 15,
+      "faster": 5,
+      "reference": {
+        "n": 15,
+        "median_s": 4.782699687,
+        "p90_s": 9.209353482
+      },
+      "tuned": {
+        "n": 15,
+        "median_s": 4.440695006,
+        "p90_s": 9.490228732
+      }
+    },
+    "joined": {
+      "n": 17,
+      "faster": 7,
+      "reference": {
+        "n": 17,
+        "median_s": 4.866632962,
+        "p90_s": 10.239716485
+      },
+      "tuned": {
+        "n": 17,
+        "median_s": 4.440695006,
+        "p90_s": 9.490228732
+      }
+    }
+  },
+  "passed": false,
+  "source": "saleor37-repeat-094f26de75.jsonl"
+}

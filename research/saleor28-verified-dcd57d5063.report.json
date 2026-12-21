@@ -1,0 +1,1883 @@
+{
+  "image": "sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056",
+  "existing_carts": 161,
+  "concurrent_groups": 21,
+  "background": {
+    "stale": 15,
+    "closed": 266,
+    "committed": 61
+  },
+  "orders": 183,
+  "receipts": 212,
+  "zero_price_lines": 212,
+  "openings": 28,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "retained": 93,
+  "consents": {
+    "used": 93,
+    "ready": 7
+  },
+  "timed": {
+    "immediate": {
+      "carts": 21,
+      "outcomes": {
+        "partial": 20,
+        "abandoned": 1
+      },
+      "abandoned": 1,
+      "orders": 20,
+      "on_time": 0,
+      "in_flight_at_limit": 20,
+      "units": 20,
+      "median_result_s": 21.570904066,
+      "eventual_value": {
+        "2000": 40000,
+        "5000": 100000,
+        "8000": 160000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "four": {
+      "carts": 21,
+      "outcomes": {
+        "partial": 10,
+        "abandoned": 8,
+        "committed": 2,
+        "stale": 1
+      },
+      "abandoned": 8,
+      "orders": 12,
+      "on_time": 0,
+      "in_flight_at_limit": 12,
+      "units": 14,
+      "median_result_s": 19.01614401,
+      "eventual_value": {
+        "2000": 40000,
+        "5000": 70000,
+        "8000": 100000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "budget": {
+      "carts": 21,
+      "outcomes": {
+        "partial": 14,
+        "committed": 4,
+        "abandoned": 2,
+        "stale": 1
+      },
+      "abandoned": 2,
+      "orders": 18,
+      "on_time": 0,
+      "in_flight_at_limit": 18,
+      "units": 22,
+      "median_result_s": 21.902304173,
+      "eventual_value": {
+        "2000": 68000,
+        "5000": 110000,
+        "8000": 152000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "reserve": {
+      "carts": 21,
+      "outcomes": {
+        "partial": 14,
+        "committed": 4,
+        "abandoned": 2,
+        "stale": 1
+      },
+      "abandoned": 2,
+      "orders": 18,
+      "on_time": 0,
+      "in_flight_at_limit": 18,
+      "units": 22,
+      "median_result_s": 21.547970646,
+      "eventual_value": {
+        "2000": 68000,
+        "5000": 110000,
+        "8000": 152000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "value": {
+      "carts": 21,
+      "outcomes": {
+        "partial": 17,
+        "refresh": 1,
+        "abandoned": 1,
+        "stale": 1,
+        "committed": 1
+      },
+      "abandoned": 1,
+      "orders": 18,
+      "on_time": 0,
+      "in_flight_at_limit": 18,
+      "units": 19,
+      "median_result_s": 19.925678709,
+      "eventual_value": {
+        "2000": 44000,
+        "5000": 95000,
+        "8000": 146000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    }
+  },
+  "by_limit": {
+    "3": {
+      "immediate": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 6,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 6,
+        "median_result_s": 19.422305474,
+        "eventual_value": {
+          "2000": 12000,
+          "5000": 30000,
+          "8000": 48000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "four": {
+        "carts": 7,
+        "outcomes": {
+          "abandoned": 7
+        },
+        "abandoned": 7,
+        "orders": 0,
+        "on_time": 0,
+        "in_flight_at_limit": 0,
+        "units": 0,
+        "median_result_s": 3.011338661,
+        "eventual_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "budget": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 6,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 6,
+        "median_result_s": 19.485970967,
+        "eventual_value": {
+          "2000": 12000,
+          "5000": 30000,
+          "8000": 48000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "reserve": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 6,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 6,
+        "median_result_s": 19.587920216,
+        "eventual_value": {
+          "2000": 12000,
+          "5000": 30000,
+          "8000": 48000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "value": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 6,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 6,
+        "median_result_s": 19.43712189,
+        "eventual_value": {
+          "2000": 12000,
+          "5000": 30000,
+          "8000": 48000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      }
+    },
+    "6": {
+      "immediate": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 7
+        },
+        "abandoned": 0,
+        "orders": 7,
+        "on_time": 0,
+        "in_flight_at_limit": 7,
+        "units": 7,
+        "median_result_s": 24.874239729,
+        "eventual_value": {
+          "2000": 14000,
+          "5000": 35000,
+          "8000": 56000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "four": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 5,
+          "committed": 1,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 7,
+        "median_result_s": 25.005846666,
+        "eventual_value": {
+          "2000": 20000,
+          "5000": 35000,
+          "8000": 50000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "budget": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 5,
+          "committed": 1,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 7,
+        "median_result_s": 25.05160859,
+        "eventual_value": {
+          "2000": 20000,
+          "5000": 35000,
+          "8000": 50000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "reserve": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 5,
+          "committed": 1,
+          "abandoned": 1
+        },
+        "abandoned": 1,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 7,
+        "median_result_s": 24.903958348,
+        "eventual_value": {
+          "2000": 20000,
+          "5000": 35000,
+          "8000": 50000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "value": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 7
+        },
+        "abandoned": 0,
+        "orders": 7,
+        "on_time": 0,
+        "in_flight_at_limit": 7,
+        "units": 7,
+        "median_result_s": 24.936642902,
+        "eventual_value": {
+          "2000": 14000,
+          "5000": 35000,
+          "8000": 56000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      }
+    },
+    "10": {
+      "immediate": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 7
+        },
+        "abandoned": 0,
+        "orders": 7,
+        "on_time": 0,
+        "in_flight_at_limit": 7,
+        "units": 7,
+        "median_result_s": 17.087936793,
+        "eventual_value": {
+          "2000": 14000,
+          "5000": 35000,
+          "8000": 56000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "four": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 5,
+          "stale": 1,
+          "committed": 1
+        },
+        "abandoned": 0,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 7,
+        "median_result_s": 19.114554288,
+        "eventual_value": {
+          "2000": 20000,
+          "5000": 35000,
+          "8000": 50000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "budget": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 3,
+          "committed": 3,
+          "stale": 1
+        },
+        "abandoned": 0,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 9,
+        "median_result_s": 21.401703959,
+        "eventual_value": {
+          "2000": 36000,
+          "5000": 45000,
+          "8000": 54000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "reserve": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 3,
+          "committed": 3,
+          "stale": 1
+        },
+        "abandoned": 0,
+        "orders": 6,
+        "on_time": 0,
+        "in_flight_at_limit": 6,
+        "units": 9,
+        "median_result_s": 21.361557453,
+        "eventual_value": {
+          "2000": 36000,
+          "5000": 45000,
+          "8000": 54000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      },
+      "value": {
+        "carts": 7,
+        "outcomes": {
+          "partial": 4,
+          "refresh": 1,
+          "stale": 1,
+          "committed": 1
+        },
+        "abandoned": 0,
+        "orders": 5,
+        "on_time": 0,
+        "in_flight_at_limit": 5,
+        "units": 6,
+        "median_result_s": 19.286082435,
+        "eventual_value": {
+          "2000": 18000,
+          "5000": 30000,
+          "8000": 42000
+        },
+        "on_time_value": {
+          "2000": 0,
+          "5000": 0,
+          "8000": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": 0,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1838840340,
+      "finish_ns": 17087936793
+    },
+    {
+      "group": 0,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4136029117,
+      "finish_ns": 19241623023
+    },
+    {
+      "group": 0,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8654585209,
+      "finish_ns": 21401703959
+    },
+    {
+      "group": 0,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 7810032705,
+      "finish_ns": 21361557453
+    },
+    {
+      "group": 0,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5238120075,
+      "finish_ns": 19286082435
+    },
+    {
+      "group": 1,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2553425393,
+      "finish_ns": 13052717774
+    },
+    {
+      "group": 1,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4063840403,
+      "finish_ns": 17660618333
+    },
+    {
+      "group": 1,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 7382093531,
+      "finish_ns": 18586742160
+    },
+    {
+      "group": 1,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 7464488606,
+      "finish_ns": 18580020530
+    },
+    {
+      "group": 1,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5184777504,
+      "finish_ns": 19796458902
+    },
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1952369269,
+      "finish_ns": 21570904066
+    },
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4207946996,
+      "finish_ns": 24381360197
+    },
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5294034889,
+      "finish_ns": 24414699719
+    },
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3458847979,
+      "finish_ns": 23653146048
+    },
+    {
+      "group": 2,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1923610370,
+      "finish_ns": 22416708280
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1108093116,
+      "finish_ns": 18866202460
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3136883776
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2196126777,
+      "finish_ns": 18596546204
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1147148713,
+      "finish_ns": 18402670763
+    },
+    {
+      "group": 4,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1108437999,
+      "finish_ns": 18521749913
+    },
+    {
+      "group": 5,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2306006089,
+      "finish_ns": 17662096943
+    },
+    {
+      "group": 5,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3011338661
+    },
+    {
+      "group": 5,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2328820668,
+      "finish_ns": 17691943481
+    },
+    {
+      "group": 5,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2527690124,
+      "finish_ns": 17816874694
+    },
+    {
+      "group": 5,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2727275613,
+      "finish_ns": 18036404563
+    },
+    {
+      "group": 6,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2447749221,
+      "finish_ns": 29075814789
+    },
+    {
+      "group": 6,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4470611340,
+      "finish_ns": 31152844605
+    },
+    {
+      "group": 6,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 6907366178,
+      "finish_ns": 21758341615
+    },
+    {
+      "group": 6,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 6606739434,
+      "finish_ns": 21609092684
+    },
+    {
+      "group": 6,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "refresh",
+      "result": "refresh",
+      "dispatch_ns": null,
+      "finish_ns": 5073959711
+    },
+    {
+      "group": 7,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2163491399,
+      "finish_ns": 65975192497
+    },
+    {
+      "group": 7,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3005287738
+    },
+    {
+      "group": 7,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2164008860,
+      "finish_ns": 66563166374
+    },
+    {
+      "group": 7,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2167641172,
+      "finish_ns": 66002304773
+    },
+    {
+      "group": 7,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2169854062,
+      "finish_ns": 66270745946
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2798090747,
+      "finish_ns": 24524490282
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3003288873
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2722659091,
+      "finish_ns": 24496365901
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2767303309,
+      "finish_ns": 24925974670
+    },
+    {
+      "group": 8,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2803948849,
+      "finish_ns": 25351537345
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1770376963,
+      "finish_ns": 20234292435
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3369539790,
+      "finish_ns": 17425884239
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3394866700,
+      "finish_ns": 17514627524
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3390881335,
+      "finish_ns": 16482785427
+    },
+    {
+      "group": 9,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1795517902,
+      "finish_ns": 19925678709
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2817150378,
+      "finish_ns": 19422305474
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3005197295
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2445635292,
+      "finish_ns": 19485970967
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2718740568,
+      "finish_ns": 19587920216
+    },
+    {
+      "group": 10,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2535174363,
+      "finish_ns": 19437121890
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1805868741,
+      "finish_ns": 42897600590
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 29420794315
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 29395279077
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 29374650247
+    },
+    {
+      "group": 12,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1788820028,
+      "finish_ns": 42758132518
+    },
+    {
+      "group": 13,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3959407737,
+      "finish_ns": 24874239729
+    },
+    {
+      "group": 13,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4310759902,
+      "finish_ns": 25005846666
+    },
+    {
+      "group": 13,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5228983845,
+      "finish_ns": 25051608590
+    },
+    {
+      "group": 13,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3924621948,
+      "finish_ns": 24903958348
+    },
+    {
+      "group": 13,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3955488522,
+      "finish_ns": 24936642902
+    },
+    {
+      "group": 14,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1379767842,
+      "finish_ns": 19829736042
+    },
+    {
+      "group": 14,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4408530403,
+      "finish_ns": 19664855848
+    },
+    {
+      "group": 14,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5712010828,
+      "finish_ns": 22156535764
+    },
+    {
+      "group": 14,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3943393244,
+      "finish_ns": 19634252602
+    },
+    {
+      "group": 14,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1506077451,
+      "finish_ns": 19817444296
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1904996872,
+      "finish_ns": 63987169322
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4278288326,
+      "finish_ns": 65808388469
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5424746456,
+      "finish_ns": 65628713156
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3282681116,
+      "finish_ns": 63963171612
+    },
+    {
+      "group": 15,
+      "scenario": "release",
+      "delay": 3.75,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 1825677753,
+      "finish_ns": 64070117197
+    },
+    {
+      "group": 16,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 3398475200,
+      "finish_ns": 23217266204
+    },
+    {
+      "group": 16,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4541696918,
+      "finish_ns": 22984033449
+    },
+    {
+      "group": 16,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8396012781,
+      "finish_ns": 26125055747
+    },
+    {
+      "group": 16,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 7579458033,
+      "finish_ns": 26134588814
+    },
+    {
+      "group": 16,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5348335201,
+      "finish_ns": 23256381247
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 6,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5056819320,
+      "finish_ns": 31084867542
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 6,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5068427253,
+      "finish_ns": 29877841922
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 6,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5272587312,
+      "finish_ns": 30211048463
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 6,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5149562807,
+      "finish_ns": 31092149384
+    },
+    {
+      "group": 17,
+      "scenario": "release",
+      "delay": 1.75,
+      "limit_s": 6,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4983600324,
+      "finish_ns": 29865501107
+    },
+    {
+      "group": 18,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3365751279
+    },
+    {
+      "group": 18,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3356813428
+    },
+    {
+      "group": 18,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3368495176
+    },
+    {
+      "group": 18,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3376103400
+    },
+    {
+      "group": 18,
+      "scenario": "hold",
+      "delay": 0,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3378944865
+    },
+    {
+      "group": 19,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 961848287,
+      "finish_ns": 13901858917
+    },
+    {
+      "group": 19,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "split",
+      "result": "stale",
+      "dispatch_ns": 4220951041,
+      "finish_ns": 17678304514
+    },
+    {
+      "group": 19,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "split",
+      "result": "stale",
+      "dispatch_ns": 8734108131,
+      "finish_ns": 17653412171
+    },
+    {
+      "group": 19,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "split",
+      "result": "stale",
+      "dispatch_ns": 7351048716,
+      "finish_ns": 17651380909
+    },
+    {
+      "group": 19,
+      "scenario": "race",
+      "delay": 0,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "split",
+      "result": "stale",
+      "dispatch_ns": 5245581488,
+      "finish_ns": 17809974898
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 3,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2898548401,
+      "finish_ns": 48727732672
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 3,
+      "arm": "four",
+      "action": "abandoned",
+      "result": "abandoned",
+      "dispatch_ns": null,
+      "finish_ns": 3015703596
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 3,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2842434434,
+      "finish_ns": 48730588338
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 3,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2766865913,
+      "finish_ns": 48749306749
+    },
+    {
+      "group": 20,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 3,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2932907124,
+      "finish_ns": 49740600830
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2504656789,
+      "finish_ns": 23231465488
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3959082074,
+      "finish_ns": 19016144010
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3904335064,
+      "finish_ns": 18807724267
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 3910531647,
+      "finish_ns": 18901340530
+    },
+    {
+      "group": 21,
+      "scenario": "release",
+      "delay": 0.6,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "full",
+      "result": "committed",
+      "dispatch_ns": 4044338675,
+      "finish_ns": 18927648263
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 10,
+      "arm": "immediate",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 2597171016,
+      "finish_ns": 16728044639
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 10,
+      "arm": "four",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 4106485951,
+      "finish_ns": 19114554288
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 10,
+      "arm": "budget",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 8441894442,
+      "finish_ns": 21902304173
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 10,
+      "arm": "reserve",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 7727880794,
+      "finish_ns": 21547970646
+    },
+    {
+      "group": 22,
+      "scenario": "release",
+      "delay": 6.5,
+      "limit_s": 10,
+      "arm": "value",
+      "action": "split",
+      "result": "partial",
+      "dispatch_ns": 5120816718,
+      "finish_ns": 20897329026
+    }
+  ],
+  "calibration": {
+    "source": "saleor27-verified-ac4b1f3dee.jsonl",
+    "sha256": "13a9775dff216b085e12dfe4eea3e8c5da60657a14504a8bc71394457d1fa7d1",
+    "holds": 18,
+    "full": 24,
+    "split": 51,
+    "dispatch_median_ns": {
+      "committed": 4375772291.0,
+      "partial": 1561659770
+    },
+    "p80_split_ns": 2789718563,
+    "targets_ns": {
+      "3": 0,
+      "6": 1000000000,
+      "10": 5000000000
+    }
+  },
+  "timed_arms": [
+    "immediate",
+    "four",
+    "budget",
+    "reserve",
+    "value"
+  ],
+  "execution_ns": {
+    "committed": {
+      "n": 11,
+      "minimum": 11115531924,
+      "median": 14850975437,
+      "maximum": 15057061936,
+      "longer_than_max_patience": 11
+    },
+    "partial": {
+      "n": 75,
+      "minimum": 10499292381,
+      "median": 19120664830,
+      "maximum": 64399157514,
+      "longer_than_max_patience": 75
+    }
+  },
+  "checkpoints_ns": {
+    "immediate": {
+      "3": 0,
+      "6": 0,
+      "10": 0
+    },
+    "four": {
+      "3": 4000000000,
+      "6": 4000000000,
+      "10": 4000000000
+    },
+    "budget": {
+      "3": 2000000000,
+      "6": 5000000000,
+      "10": 8000000000
+    },
+    "reserve": {
+      "3": 210281437,
+      "6": 3210281437,
+      "10": 7210281437
+    },
+    "value": {
+      "3": 0,
+      "6": 1000000000,
+      "10": 5000000000
+    }
+  },
+  "paired_vs_budget": {
+    "immediate": {
+      "better": 0,
+      "equal": 21,
+      "worse": 0,
+      "delta": 0
+    },
+    "four": {
+      "better": 0,
+      "equal": 21,
+      "worse": 0,
+      "delta": 0
+    },
+    "budget": {
+      "better": 0,
+      "equal": 21,
+      "worse": 0,
+      "delta": 0
+    },
+    "reserve": {
+      "better": 0,
+      "equal": 21,
+      "worse": 0,
+      "delta": 0
+    },
+    "value": {
+      "better": 0,
+      "equal": 21,
+      "worse": 0,
+      "delta": 0
+    }
+  },
+  "without_races": {
+    "immediate": {
+      "carts": 18,
+      "outcomes": {
+        "partial": 17,
+        "abandoned": 1
+      },
+      "abandoned": 1,
+      "orders": 17,
+      "on_time": 0,
+      "in_flight_at_limit": 17,
+      "units": 17,
+      "median_result_s": 22.394085135,
+      "eventual_value": {
+        "2000": 34000,
+        "5000": 85000,
+        "8000": 136000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "four": {
+      "carts": 18,
+      "outcomes": {
+        "partial": 9,
+        "abandoned": 7,
+        "committed": 2
+      },
+      "abandoned": 7,
+      "orders": 11,
+      "on_time": 0,
+      "in_flight_at_limit": 11,
+      "units": 13,
+      "median_result_s": 19.065349149,
+      "eventual_value": {
+        "2000": 38000,
+        "5000": 65000,
+        "8000": 92000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "budget": {
+      "carts": 18,
+      "outcomes": {
+        "partial": 12,
+        "committed": 4,
+        "abandoned": 2
+      },
+      "abandoned": 2,
+      "orders": 16,
+      "on_time": 0,
+      "in_flight_at_limit": 16,
+      "units": 20,
+      "median_result_s": 22.0294199685,
+      "eventual_value": {
+        "2000": 64000,
+        "5000": 100000,
+        "8000": 136000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "reserve": {
+      "carts": 18,
+      "outcomes": {
+        "partial": 12,
+        "committed": 4,
+        "abandoned": 2
+      },
+      "abandoned": 2,
+      "orders": 16,
+      "on_time": 0,
+      "in_flight_at_limit": 16,
+      "units": 20,
+      "median_result_s": 21.578531665,
+      "eventual_value": {
+        "2000": 64000,
+        "5000": 100000,
+        "8000": 136000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    },
+    "value": {
+      "carts": 18,
+      "outcomes": {
+        "partial": 15,
+        "refresh": 1,
+        "abandoned": 1,
+        "committed": 1
+      },
+      "abandoned": 1,
+      "orders": 16,
+      "on_time": 0,
+      "in_flight_at_limit": 16,
+      "units": 17,
+      "median_result_s": 20.4115038675,
+      "eventual_value": {
+        "2000": 40000,
+        "5000": 85000,
+        "8000": 130000
+      },
+      "on_time_value": {
+        "2000": 0,
+        "5000": 0,
+        "8000": 0
+      }
+    }
+  },
+  "source": "saleor28-verified-dcd57d5063.jsonl"
+}

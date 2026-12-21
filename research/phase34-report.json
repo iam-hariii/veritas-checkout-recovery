@@ -1,0 +1,419 @@
+{
+  "saleor30-verified-fc4bae376e.jsonl": {
+    "deadline_rules": [
+      {
+        "limited_at_seconds": [],
+        "result": {
+          "carts": 60,
+          "orders": 44,
+          "on_time": 13,
+          "abandoned": 2,
+          "on_time_value": {
+            "2000": 42000,
+            "5000": 75000,
+            "8000": 108000
+          },
+          "eventual_value": {
+            "2000": 152000,
+            "5000": 260000,
+            "8000": 368000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          10
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 42,
+          "on_time": 16,
+          "abandoned": 6,
+          "on_time_value": {
+            "2000": 40000,
+            "5000": 85000,
+            "8000": 130000
+          },
+          "eventual_value": {
+            "2000": 132000,
+            "5000": 240000,
+            "8000": 348000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          6
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 43,
+          "on_time": 14,
+          "abandoned": 3,
+          "on_time_value": {
+            "2000": 52000,
+            "5000": 85000,
+            "8000": 118000
+          },
+          "eventual_value": {
+            "2000": 150000,
+            "5000": 255000,
+            "8000": 360000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          6,
+          10
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 41,
+          "on_time": 17,
+          "abandoned": 7,
+          "on_time_value": {
+            "2000": 50000,
+            "5000": 95000,
+            "8000": 140000
+          },
+          "eventual_value": {
+            "2000": 130000,
+            "5000": 235000,
+            "8000": 340000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 38,
+          "on_time": 17,
+          "abandoned": 10,
+          "on_time_value": {
+            "2000": 50000,
+            "5000": 95000,
+            "8000": 140000
+          },
+          "eventual_value": {
+            "2000": 124000,
+            "5000": 220000,
+            "8000": 316000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3,
+          10
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 36,
+          "on_time": 20,
+          "abandoned": 14,
+          "on_time_value": {
+            "2000": 48000,
+            "5000": 105000,
+            "8000": 162000
+          },
+          "eventual_value": {
+            "2000": 104000,
+            "5000": 200000,
+            "8000": 296000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3,
+          6
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 37,
+          "on_time": 18,
+          "abandoned": 11,
+          "on_time_value": {
+            "2000": 60000,
+            "5000": 105000,
+            "8000": 150000
+          },
+          "eventual_value": {
+            "2000": 122000,
+            "5000": 215000,
+            "8000": 308000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3,
+          6,
+          10
+        ],
+        "result": {
+          "carts": 60,
+          "orders": 35,
+          "on_time": 21,
+          "abandoned": 15,
+          "on_time_value": {
+            "2000": 58000,
+            "5000": 115000,
+            "8000": 172000
+          },
+          "eventual_value": {
+            "2000": 102000,
+            "5000": 195000,
+            "8000": 288000
+          }
+        },
+        "qualifies": false
+      }
+    ],
+    "hindsight_combinations": 4096,
+    "hindsight_qualifying": 24,
+    "hindsight_best": {
+      "result": {
+        "carts": 60,
+        "orders": 46,
+        "on_time": 16,
+        "abandoned": 2,
+        "on_time_value": {
+          "2000": 56000,
+          "5000": 95000,
+          "8000": 134000
+        },
+        "eventual_value": {
+          "2000": 156000,
+          "5000": 270000,
+          "8000": 384000
+        }
+      },
+      "limited_pair_starts": [
+        10,
+        12
+      ]
+    },
+    "unsafe_restores": 0,
+    "restricted_commits": 0
+  },
+  "saleor32-verified-f92fedc053.jsonl": {
+    "deadline_rules": [
+      {
+        "limited_at_seconds": [],
+        "result": {
+          "carts": 108,
+          "orders": 81,
+          "on_time": 10,
+          "abandoned": 6,
+          "on_time_value": {
+            "2000": 68000,
+            "5000": 80000,
+            "8000": 92000
+          },
+          "eventual_value": {
+            "2000": 210000,
+            "5000": 435000,
+            "8000": 660000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          10
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 68,
+          "on_time": 12,
+          "abandoned": 18,
+          "on_time_value": {
+            "2000": 80000,
+            "5000": 95000,
+            "8000": 110000
+          },
+          "eventual_value": {
+            "2000": 200000,
+            "5000": 380000,
+            "8000": 560000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          6
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 69,
+          "on_time": 11,
+          "abandoned": 20,
+          "on_time_value": {
+            "2000": 70000,
+            "5000": 85000,
+            "8000": 100000
+          },
+          "eventual_value": {
+            "2000": 186000,
+            "5000": 375000,
+            "8000": 564000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          6,
+          10
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 56,
+          "on_time": 13,
+          "abandoned": 32,
+          "on_time_value": {
+            "2000": 82000,
+            "5000": 100000,
+            "8000": 118000
+          },
+          "eventual_value": {
+            "2000": 176000,
+            "5000": 320000,
+            "8000": 464000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 51,
+          "on_time": 10,
+          "abandoned": 36,
+          "on_time_value": {
+            "2000": 68000,
+            "5000": 80000,
+            "8000": 92000
+          },
+          "eventual_value": {
+            "2000": 150000,
+            "5000": 285000,
+            "8000": 420000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3,
+          10
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 38,
+          "on_time": 12,
+          "abandoned": 48,
+          "on_time_value": {
+            "2000": 80000,
+            "5000": 95000,
+            "8000": 110000
+          },
+          "eventual_value": {
+            "2000": 140000,
+            "5000": 230000,
+            "8000": 320000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3,
+          6
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 39,
+          "on_time": 11,
+          "abandoned": 50,
+          "on_time_value": {
+            "2000": 70000,
+            "5000": 85000,
+            "8000": 100000
+          },
+          "eventual_value": {
+            "2000": 126000,
+            "5000": 225000,
+            "8000": 324000
+          }
+        },
+        "qualifies": false
+      },
+      {
+        "limited_at_seconds": [
+          3,
+          6,
+          10
+        ],
+        "result": {
+          "carts": 108,
+          "orders": 26,
+          "on_time": 13,
+          "abandoned": 62,
+          "on_time_value": {
+            "2000": 82000,
+            "5000": 100000,
+            "8000": 118000
+          },
+          "eventual_value": {
+            "2000": 116000,
+            "5000": 170000,
+            "8000": 224000
+          }
+        },
+        "qualifies": false
+      }
+    ],
+    "hindsight_combinations": 512,
+    "hindsight_qualifying": 2,
+    "hindsight_best": {
+      "result": {
+        "carts": 108,
+        "orders": 83,
+        "on_time": 12,
+        "abandoned": 6,
+        "on_time_value": {
+          "2000": 72000,
+          "5000": 90000,
+          "8000": 108000
+        },
+        "eventual_value": {
+          "2000": 214000,
+          "5000": 445000,
+          "8000": 676000
+        }
+      },
+      "limited_pair_starts": [
+        16
+      ]
+    },
+    "unsafe_restores": 0,
+    "restricted_commits": 0
+  }
+}

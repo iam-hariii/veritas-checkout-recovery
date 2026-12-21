@@ -1,0 +1,3 @@
+* text=auto eol=lf
+research/** -text
+*.png binary

@@ -1,0 +1,7 @@
+Offline model only
+latest_per_reason 0 unsafe, hidden, read attempts {'original': [0, 4, 23], 'added': [0, 2, 6]}
+latest_per_reason 1 unsafe, hidden, read attempts {'original': [0, 3, 25], 'added': [0, 2, 9]}
+revision_ledger 0 unsafe, hidden, read attempts {'original': [0, 4, 23], 'added': [0, 2, 6]}
+revision_ledger 1 unsafe, hidden, read attempts {'original': [0, 3, 25], 'added': [0, 2, 9]}
+veritas 0 unsafe, hidden, read attempts {'original': [0, 4, 23], 'added': [0, 2, 6]}
+veritas 1 unsafe, hidden, read attempts {'original': [0, 3, 25], 'added': [0, 2, 9]}

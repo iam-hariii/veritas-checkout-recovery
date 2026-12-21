@@ -1,0 +1,33 @@
+{
+  "phase": 39,
+  "repeat": true,
+  "pairs": 13,
+  "results": {
+    "control": {
+      "approval_changed": 6,
+      "cart_changed": 1,
+      "withdrawn": 1,
+      "expired": 1,
+      "stale": 2,
+      "committed": 2
+    },
+    "candidate": {
+      "committed": 5,
+      "approval_changed": 1,
+      "stale": 2
+    }
+  },
+  "recovered": [
+    "double",
+    "during_release",
+    "renew"
+  ],
+  "explicit_replacements": 4,
+  "orders": 7,
+  "retained": 7,
+  "openings": 28,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "duplicate_orders": 0,
+  "source": "saleor39-repeat-d1813054bc.jsonl"
+}

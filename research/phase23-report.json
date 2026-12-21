@@ -1,0 +1,138 @@
+{
+  "saved_paused": true,
+  "synthetic": {
+    "stable": {
+      "first_seed": 51000,
+      "streams": 60,
+      "delay_holds": 0,
+      "promoted": 43,
+      "active_at_boundary": 43,
+      "phase22": {
+        "cases": 34560,
+        "correct": 14468,
+        "wrong": 391,
+        "regret": 1874000
+      },
+      "phase23": {
+        "cases": 34560,
+        "correct": 13783,
+        "wrong": 373,
+        "regret": 1784000
+      }
+    },
+    "variable": {
+      "first_seed": 52000,
+      "streams": 60,
+      "delay_holds": 0,
+      "promoted": 32,
+      "active_at_boundary": 32,
+      "phase22": {
+        "cases": 34560,
+        "correct": 12416,
+        "wrong": 666,
+        "regret": 3099000
+      },
+      "phase23": {
+        "cases": 34560,
+        "correct": 11378,
+        "wrong": 586,
+        "regret": 2747000
+      }
+    },
+    "faster": {
+      "first_seed": 53000,
+      "streams": 40,
+      "delay_holds": 12,
+      "promoted": 33,
+      "active_at_boundary": 31,
+      "phase22": {
+        "cases": 18720,
+        "correct": 199,
+        "wrong": 396,
+        "regret": 1926000
+      },
+      "phase23": {
+        "cases": 18720,
+        "correct": 193,
+        "wrong": 166,
+        "regret": 806000
+      }
+    },
+    "slower": {
+      "first_seed": 54000,
+      "streams": 40,
+      "delay_holds": 18,
+      "promoted": 32,
+      "active_at_boundary": 27,
+      "phase22": {
+        "cases": 16560,
+        "correct": 358,
+        "wrong": 180,
+        "regret": 900000
+      },
+      "phase23": {
+        "cases": 16560,
+        "correct": 358,
+        "wrong": 81,
+        "regret": 405000
+      }
+    },
+    "moderate": {
+      "first_seed": 55000,
+      "streams": 40,
+      "delay_holds": 24,
+      "promoted": 28,
+      "active_at_boundary": 22,
+      "phase22": {
+        "cases": 14400,
+        "correct": 359,
+        "wrong": 177,
+        "regret": 876000
+      },
+      "phase23": {
+        "cases": 14400,
+        "correct": 353,
+        "wrong": 62,
+        "regret": 307000
+      }
+    },
+    "A_only": {
+      "first_seed": 56000,
+      "streams": 40,
+      "delay_holds": 12,
+      "promoted": 25,
+      "active_at_boundary": 22,
+      "phase22": {
+        "cases": 18720,
+        "correct": 603,
+        "wrong": 317,
+        "regret": 1522000
+      },
+      "phase23": {
+        "cases": 18720,
+        "correct": 497,
+        "wrong": 111,
+        "regret": 528000
+      }
+    }
+  },
+  "phase22_replay": {
+    "first_seed": 36000,
+    "streams": 30,
+    "delay_holds": 12,
+    "promoted": 19,
+    "active_at_boundary": 15,
+    "phase22": {
+      "cases": 14040,
+      "correct": 112,
+      "wrong": 223,
+      "regret": 1106000
+    },
+    "phase23": {
+      "cases": 14040,
+      "correct": 112,
+      "wrong": 92,
+      "regret": 457000
+    }
+  }
+}

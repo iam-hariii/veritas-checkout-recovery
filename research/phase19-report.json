@@ -1,0 +1,2961 @@
+{
+  "boundary": 132.033930914,
+  "alarm": {
+    "time": 318.225560019,
+    "hold": "18",
+    "window": 10,
+    "direction": "slower",
+    "score": 6.244367061917786
+  },
+  "summary": {
+    "stable": {
+      "ranked_before": 106,
+      "withheld": 0,
+      "withheld_suboptimal": 0,
+      "retained_suboptimal": 5
+    },
+    "shift": {
+      "ranked_before": 76,
+      "withheld": 38,
+      "withheld_suboptimal": 16,
+      "retained_suboptimal": 14
+    }
+  },
+  "decisions": [
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 0.0,
+      "hold": "0",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 4.618210266,
+      "hold": "1",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 14.981926273,
+      "hold": "2",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 22.226760327,
+      "hold": "3",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 28.580500003,
+      "hold": "4",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 43.53031528,
+      "hold": "5",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 46.246322633,
+      "hold": "6",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 59.799770975,
+      "hold": "7",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 63.110077654,
+      "hold": "8",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 73.579922824,
+      "hold": "9",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 2000
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 82.080456796,
+      "hold": "10",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 87.062211315,
+      "hold": "11",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.25897506,
+      "hold": "12",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 125.383191554,
+      "hold": "13",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 8000
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 132.033930914,
+      "hold": "14",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 2000
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 144.678979799,
+      "hold": "15",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "split",
+      "reason": "listing",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 8000
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 264.88056572799997,
+      "hold": "16",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 286.519685237,
+      "hold": "17",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "wait",
+      "reason": "listing",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "uncertain_value",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 8000
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 308.225560019,
+      "hold": "18",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "wait",
+      "reason": "pooled",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 8000
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 322.01231154699997,
+      "hold": "19",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 338.016492402,
+      "hold": "20",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 8000
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 358.529373134,
+      "hold": "21",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "split",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 10,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 10,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 10,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 30,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 30,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 385.300026043,
+      "hold": "22",
+      "listing": "B",
+      "window": 30,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 0
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 5,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 5,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 5,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "choice",
+      "loss": null
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 10,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 10,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 10,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 8000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 30,
+      "value": 2000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 2000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 30,
+      "value": 5000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 5000
+    },
+    {
+      "time": 407.250463852,
+      "hold": "23",
+      "listing": "A",
+      "window": 30,
+      "value": 8000,
+      "action": "choice",
+      "reason": "drift",
+      "baseline": "wait",
+      "loss": 8000
+    }
+  ],
+  "observations": [
+    {
+      "time": 5.0,
+      "hold": "0",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": false
+    },
+    {
+      "time": 5.594274216,
+      "hold": "0",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 5.594274216,
+      "hold": "0",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 9.618210266,
+      "hold": "1",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 9.949998318,
+      "hold": "1",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 9.949998318,
+      "hold": "1",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 19.497885587,
+      "hold": "2",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 19.497885587,
+      "hold": "2",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 19.497885587,
+      "hold": "2",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 27.226760327,
+      "hold": "3",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 28.540043929,
+      "hold": "3",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 28.540043929,
+      "hold": "3",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 33.580500003,
+      "hold": "4",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": false
+    },
+    {
+      "time": 36.881992479,
+      "hold": "4",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 36.881992479,
+      "hold": "4",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 48.53031528,
+      "hold": "5",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 50.577396342,
+      "hold": "6",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 50.577396342,
+      "hold": "6",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 50.577396342,
+      "hold": "6",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 50.955496271,
+      "hold": "5",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 50.955496271,
+      "hold": "5",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 64.361638904,
+      "hold": "7",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 64.361638904,
+      "hold": "7",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 64.361638904,
+      "hold": "7",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 68.11007765400001,
+      "hold": "8",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 69.394754973,
+      "hold": "8",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 69.394754973,
+      "hold": "8",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 77.954914199,
+      "hold": "9",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 77.954914199,
+      "hold": "9",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 77.954914199,
+      "hold": "9",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 86.824761864,
+      "hold": "10",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": true
+    },
+    {
+      "time": 86.824761864,
+      "hold": "10",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 86.824761864,
+      "hold": "10",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 90.940148141,
+      "hold": "11",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 90.940148141,
+      "hold": "11",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 90.940148141,
+      "hold": "11",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 129.758911842,
+      "hold": "12",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 129.758911842,
+      "hold": "12",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 129.758911842,
+      "hold": "12",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 130.383191554,
+      "hold": "13",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 131.033930914,
+      "hold": "13",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 131.033930914,
+      "hold": "13",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 137.033930914,
+      "hold": "14",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": false
+    },
+    {
+      "time": 142.033930914,
+      "hold": "14",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    },
+    {
+      "time": 144.168761754,
+      "hold": "14",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 149.476532386,
+      "hold": "15",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": true
+    },
+    {
+      "time": 149.476532386,
+      "hold": "15",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 149.476532386,
+      "hold": "15",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 269.88056572799997,
+      "hold": "16",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 274.88056572799997,
+      "hold": "16",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    },
+    {
+      "time": 286.453522308,
+      "hold": "16",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 290.787727255,
+      "hold": "17",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 290.787727255,
+      "hold": "17",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 290.787727255,
+      "hold": "17",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 313.225560019,
+      "hold": "18",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": false
+    },
+    {
+      "time": 318.225560019,
+      "hold": "18",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    },
+    {
+      "time": 321.183996718,
+      "hold": "18",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 327.01231154699997,
+      "hold": "19",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": false
+    },
+    {
+      "time": 332.01231154699997,
+      "hold": "19",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    },
+    {
+      "time": 337.574130264,
+      "hold": "19",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 341.862609535,
+      "hold": "20",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": true
+    },
+    {
+      "time": 341.862609535,
+      "hold": "20",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 341.862609535,
+      "hold": "20",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 363.529373134,
+      "hold": "21",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 368.529373134,
+      "hold": "21",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    },
+    {
+      "time": 370.654756011,
+      "hold": "21",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 390.300026043,
+      "hold": "22",
+      "window": 5,
+      "forecast": 0.25,
+      "cleared": false
+    },
+    {
+      "time": 390.939667435,
+      "hold": "22",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 390.939667435,
+      "hold": "22",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": true
+    },
+    {
+      "time": 412.250463852,
+      "hold": "23",
+      "window": 5,
+      "forecast": 0.9375,
+      "cleared": false
+    },
+    {
+      "time": 417.250463852,
+      "hold": "23",
+      "window": 10,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    },
+    {
+      "time": 437.250463852,
+      "hold": "23",
+      "window": 30,
+      "forecast": 0.9615384615384616,
+      "cleared": false
+    }
+  ],
+  "stress": {
+    "20": {
+      "1": {
+        "streams": 500,
+        "alarms": 44,
+        "median_holds_if_detected": 12.0
+      },
+      "1.5": {
+        "streams": 500,
+        "alarms": 500,
+        "median_holds_if_detected": 4.0
+      },
+      "3": {
+        "streams": 500,
+        "alarms": 500,
+        "median_holds_if_detected": 2.0
+      }
+    },
+    "100": {
+      "1": {
+        "streams": 500,
+        "alarms": 4,
+        "median_holds_if_detected": 16.0
+      },
+      "1.5": {
+        "streams": 500,
+        "alarms": 500,
+        "median_holds_if_detected": 4.0
+      },
+      "3": {
+        "streams": 500,
+        "alarms": 500,
+        "median_holds_if_detected": 2.0
+      }
+    },
+    "500": {
+      "1": {
+        "streams": 500,
+        "alarms": 1,
+        "median_holds_if_detected": 23
+      },
+      "1.5": {
+        "streams": 500,
+        "alarms": 500,
+        "median_holds_if_detected": 6.0
+      },
+      "3": {
+        "streams": 500,
+        "alarms": 500,
+        "median_holds_if_detected": 3.0
+      }
+    }
+  }
+}

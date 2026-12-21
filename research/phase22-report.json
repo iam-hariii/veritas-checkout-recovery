@@ -1,0 +1,220 @@
+{
+  "saved_paused": true,
+  "synthetic": {
+    "stable": {
+      "first_seed": 32000,
+      "streams": 100,
+      "phase20": {
+        "promoted": 8,
+        "sustained": 6,
+        "shadow_alarm": 17,
+        "paused_holds": 182.46,
+        "paused_seconds": 3501.89,
+        "ranked": 4086,
+        "regret": 420000,
+        "wrong": 84,
+        "unranked_seconds": 3501.78,
+        "correct": 4002,
+        "regret_per_rank": 102.79
+      },
+      "phase21": {
+        "promoted": 80,
+        "sustained": 39,
+        "shadow_alarm": 17,
+        "paused_holds": 149.87,
+        "paused_seconds": 2876.13,
+        "ranked": 33271,
+        "regret": 4094000,
+        "wrong": 820,
+        "unranked_seconds": 2876.44,
+        "correct": 32451,
+        "regret_per_rank": 123.05
+      },
+      "phase22": {
+        "promoted": 80,
+        "sustained": 39,
+        "shadow_alarm": 17,
+        "paused_holds": 149.87,
+        "paused_seconds": 2876.13,
+        "ranked": 30014,
+        "regret": 3357000,
+        "wrong": 714,
+        "unranked_seconds": 2944.92,
+        "correct": 29300,
+        "regret_per_rank": 111.85
+      }
+    },
+    "variable": {
+      "first_seed": 33000,
+      "streams": 50,
+      "phase20": {
+        "promoted": 1,
+        "sustained": 1,
+        "shadow_alarm": 14,
+        "paused_holds": 185.72,
+        "paused_seconds": 3540.95,
+        "ranked": 576,
+        "regret": 165000,
+        "wrong": 33,
+        "unranked_seconds": 3540.95,
+        "correct": 543,
+        "regret_per_rank": 286.46
+      },
+      "phase21": {
+        "promoted": 28,
+        "sustained": 12,
+        "shadow_alarm": 14,
+        "paused_holds": 163.06,
+        "paused_seconds": 3110.41,
+        "ranked": 10547,
+        "regret": 3038000,
+        "wrong": 616,
+        "unranked_seconds": 3118.7,
+        "correct": 9931,
+        "regret_per_rank": 288.04
+      },
+      "phase22": {
+        "promoted": 28,
+        "sustained": 12,
+        "shadow_alarm": 14,
+        "paused_holds": 163.06,
+        "paused_seconds": 3110.41,
+        "ranked": 9300,
+        "regret": 2580000,
+        "wrong": 549,
+        "unranked_seconds": 3172.68,
+        "correct": 8751,
+        "regret_per_rank": 277.42
+      }
+    },
+    "after": {
+      "first_seed": 34000,
+      "streams": 50,
+      "phase20": {
+        "promoted": 2,
+        "sustained": 0,
+        "shadow_alarm": 11,
+        "paused_holds": 186.88,
+        "paused_seconds": 2536.17,
+        "ranked": 54,
+        "regret": 180000,
+        "wrong": 36,
+        "unranked_seconds": 2536.17,
+        "correct": 18,
+        "regret_per_rank": 3333.33
+      },
+      "phase21": {
+        "promoted": 38,
+        "sustained": 0,
+        "shadow_alarm": 11,
+        "paused_holds": 185.04,
+        "paused_seconds": 2531.51,
+        "ranked": 873,
+        "regret": 2868000,
+        "wrong": 579,
+        "unranked_seconds": 2531.57,
+        "correct": 294,
+        "regret_per_rank": 3285.22
+      },
+      "phase22": {
+        "promoted": 38,
+        "sustained": 0,
+        "shadow_alarm": 11,
+        "paused_holds": 185.04,
+        "paused_seconds": 2531.51,
+        "ranked": 294,
+        "regret": 392000,
+        "wrong": 196,
+        "unranked_seconds": 2534.78,
+        "correct": 98,
+        "regret_per_rank": 1333.33
+      }
+    },
+    "late_clearance": {
+      "first_seed": 35000,
+      "streams": 50,
+      "phase20": {
+        "promoted": 2,
+        "sustained": 0,
+        "shadow_alarm": 14,
+        "paused_holds": 186.92,
+        "paused_seconds": 4603.47,
+        "ranked": 36,
+        "regret": 60000,
+        "wrong": 12,
+        "unranked_seconds": 4603.27,
+        "correct": 24,
+        "regret_per_rank": 1666.67
+      },
+      "phase21": {
+        "promoted": 35,
+        "sustained": 0,
+        "shadow_alarm": 14,
+        "paused_holds": 185.52,
+        "paused_seconds": 4557.77,
+        "ranked": 665,
+        "regret": 1110000,
+        "wrong": 222,
+        "unranked_seconds": 4554.35,
+        "correct": 443,
+        "regret_per_rank": 1669.17
+      },
+      "phase22": {
+        "promoted": 35,
+        "sustained": 0,
+        "shadow_alarm": 14,
+        "paused_holds": 185.52,
+        "paused_seconds": 4557.77,
+        "ranked": 222,
+        "regret": 148000,
+        "wrong": 74,
+        "unranked_seconds": 4588.8,
+        "correct": 148,
+        "regret_per_rank": 666.67
+      }
+    },
+    "delayed_speedup": {
+      "first_seed": 36000,
+      "streams": 30,
+      "phase20": {
+        "promoted": 3,
+        "sustained": 0,
+        "shadow_alarm": 10,
+        "paused_holds": 185.53,
+        "paused_seconds": 2724.75,
+        "ranked": 396,
+        "regret": 285000,
+        "wrong": 57,
+        "unranked_seconds": 2724.75,
+        "correct": 339,
+        "regret_per_rank": 719.7
+      },
+      "phase21": {
+        "promoted": 19,
+        "sustained": 0,
+        "shadow_alarm": 10,
+        "paused_holds": 178.83,
+        "paused_seconds": 2607.63,
+        "ranked": 2198,
+        "regret": 1282000,
+        "wrong": 257,
+        "unranked_seconds": 2607.7,
+        "correct": 1941,
+        "regret_per_rank": 583.26
+      },
+      "phase22": {
+        "promoted": 19,
+        "sustained": 0,
+        "shadow_alarm": 10,
+        "paused_holds": 178.83,
+        "paused_seconds": 2607.63,
+        "ranked": 1494,
+        "regret": 1180000,
+        "wrong": 242,
+        "unranked_seconds": 2657.74,
+        "correct": 1252,
+        "regret_per_rank": 789.83
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Veritas · Checkout replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:#132d31;font:16px/1.48 system-ui,sans-serif}
+main,header>div{width:min(1100px,92%);margin:auto}header{background:#102d31;color:white}
+header>div,.row,.controls,.brand{display:flex;align-items:center;gap:14px}header>div,.row{justify-content:space-between}
+header>div{padding:15px 0}.brand{font-size:23px;letter-spacing:-1px;font-weight:720}.brand svg{width:32px}
+small,label,.tag{font:600 12px/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:1px}
+header small{color:#93e6cd}main{padding:32px 0}h1{font-size:clamp(28px,4vw,42px);line-height:1.12;letter-spacing:-1.6px;margin:0}
+p{margin:8px 0 0;color:#425d62}.summary{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0;background:#123b3e;border-radius:14px;color:white;padding:20px 0}
+.summary div{padding:0 22px}.summary div+div{border-left:1px solid #3b6061}.summary b{display:block;font-size:30px;font-weight:640;line-height:1.2}
+.summary span{color:#c8e4df;font-size:14px}.summary div:nth-child(2) b{color:#80efd0}
+.controls{flex-wrap:wrap;margin:26px 0 16px}.controls label{display:flex;gap:10px;align-items:center}button,select{font:600 15px system-ui;color:inherit;border-radius:8px;border:1px solid #aec2bb;background:white;min-height:42px;padding:8px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#057b65;background:#e5f9f1}button:focus-visible,select:focus-visible{outline:3px solid #087b65;outline-offset:3px}
+#step{margin-left:auto;color:#425d62}section,article{background:white;border:1px solid #d4dfdb;border-radius:14px;padding:22px}
+h2,h3{margin:0;letter-spacing:-.6px}h2{font-size:23px}h3{font-size:19px}
+.tag{background:#eaf0f0;color:#36565d;padding:5px 10px;border-radius:5px;display:inline-block}
+.good{color:#00624c;background:#d7f5e8}.hold{background:#fff0d8;color:#805008}
+#facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}#facts span{background:#edf3f2;border-radius:6px;padding:6px 10px;font-size:14px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+article:last-child{border-top:4px solid #087b65;padding-top:19px}
+ol{padding:0;list-style:none;counter-reset:item;display:grid;gap:8px;margin:16px 0}
+li{display:flex;gap:10px;font-size:15px}li:before{counter-increment:item;content:counter(item);background:#e8f1ef;color:#154f48;font:600 13px/24px monospace;text-align:center;min-width:24px;height:24px;border-radius:50%}
+.outcome{border-top:1px solid #dbe5e1;padding-top:14px;font-size:15px;font-weight:600;margin-top:auto}article{display:flex;flex-direction:column}
+footer{margin-top:19px;font-size:14px;color:#486063}details{margin-top:12px}summary{cursor:pointer;font-weight:600}
+@media(max-width:760px){.summary,.compare{grid-template-columns:1fr 1fr}.summary{row-gap:18px}.summary div{padding:0 14px}.summary div:nth-child(3){border:none}
+.compare{grid-template-columns:1fr}.row{flex-wrap:wrap}.controls{gap:9px}.controls label:first-child{width:100%;display:grid;gap:3px}select{max-width:100%}#step{margin-left:0}header small{font-size:10px}main{padding-top:20px}section,article{padding:16px}}
+@media(max-width:450px){.controls label:nth-child(2){width:100%}.summary span{font-size:12px}.summary b{font-size:26px}.controls button{font-size:14px}}
+</style>
+<header><div><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 5L18 31 33 5" stroke="#78ebc6" stroke-width="5" fill="none"/><path d="M13 5L18 14 23 5" fill="#fff"/></svg>Veritas</div><small>Saleor / Offline replay</small></div></header>
+<main>
+<h1>When can a buyer finish checkout?</h1>
+<p>Compare the same restriction change with and without a fresh offer. Each pair starts with two items.</p>
+<div class="summary" aria-label="Totals across both runs">
+<div><b id="pairs"></b><span>Matched cart pairs</span></div>
+<div><b id="orders"></b><span>Completed orders per path</span></div>
+<div><b id="lost"></b><span>Baseline orders lost</span></div>
+<div><b id="unsafe"></b><span>Unsafe restores observed</span></div>
+</div>
+<div class="controls"><label>Scenario <select id="scenario"></select></label>
+<label>Run <select id="run"><option value="1">1 · Original</option><option value="2">2 · Reversed</option></select></label>
+<small id="step"></small><button id="prev">← Back</button><button id="next">Next →</button></div>
+<div aria-live="polite" id="scene">
+<section><div class="row"><h2 id="title"></h2><span id="impact" class="tag"></span></div><p id="story"></p><div id="facts"></div></section>
+<div class="compare" id="compare"></div>
+</div>
+<footer>Recorded local Saleor 3.23 trials · Synthetic buyers · Zero-total orders · No live requests
+<details><summary>How to read the evidence</summary><p>Each run tests 13 cases, with two separate carts per case. Counts cover both runs. A release permits a new offer only for a currently eligible item. A buyer still has to confirm. The displayed revision is the listing sequence at the end of the case, before fixture cleanup.</p>
+<p>Outcomes come from Phase 39 cart, receipt and approval records. The replay cannot grant permission or place an order. These selected cases do not measure live conversion or revenue.</p></details></footer>
+<noscript>Enable JavaScript locally to replay the cases, or use the Python demo.</noscript>
+</main>
+<script id="evidence" type="application/json">__VERITAS_JSON__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), data=JSON.parse(el('evidence').textContent), stats=data.report;
+const cases=data.rows.filter(r=>r.run===1);
+function add(parent,kind,copy,cls=''){const item=document.createElement(kind);item.textContent=copy;item.className=cls;parent.append(item);return item}
+function show(id,text){el(id).textContent=text}
+for(const r of cases)add(el('scenario'),'option',r.title).value=r.key;
+show('pairs',data.rows.length);show('orders',stats.observed.control.ordered+' → '+stats.observed.candidate.ordered);
+show('lost',stats.lost_orders);show('unsafe',stats.verification.unsafe_restores);
+const reasons={expired:'The approval has expired.',withdrawn:'The buyer withdrew permission.',cart_changed:'The cart no longer matches the approval.',unavailable:'No eligible revision is available.'};
+function draw(r,side){
+ const candidate=side==='candidate',out=r[side],panel=add(el('compare'),'article',''),head=add(panel,'div','','row');
+ add(head,'h3',candidate?'Fresh confirmation':'Original approval');
+ add(head,'span',out.ordered?'Order saved':'No order','tag '+(out.ordered?'good':'hold'));
+ const list=add(panel,'ol',''),line=text=>add(list,'li',text);
+ line('Buyer approves item '+r.picked+' at revision '+r.old+'.');
+ if(out.attempts.includes('stale'))line('A block arrives before commit. Roll back the order.');
+ if(candidate){
+   if(r.offered)line('Offer item '+r.picked+' again at revision '+r.offered+'.');
+   if(r.decision==='declined')line('Buyer declines. Retire the approval.');
+   if(r.decision==='offer_changed')line('The offer has changed again. Stop.');
+   if(r.decision==='renewed')line('Buyer confirms. Replace the old approval once.');
+   if(reasons[r.review])line(reasons[r.review]);
+   if(r.review==='current')line('The selected revision still matches.');
+ }
+ for(const attempt of out.attempts){
+   if(reasons[attempt])line(reasons[attempt]);
+   if(attempt==='approval_changed')line('Reject the superseded approval before purchase.');
+   if(attempt==='committed')line('Commit item '+r.picked+' and its receipt together.');
+ }
+ if(candidate&&r.replay==='used')line('A duplicate purchase attempt is refused.');
+ add(panel,'div','Cart remaining · '+Object.entries(out.items).map(([k,v])=>k+' × '+v).join('   /   '),'outcome');
+}
+function render(){
+ const r=data.rows.find(x=>x.run===Number(el('run').value)&&x.key===el('scenario').value);
+ show('step',(el('scenario').selectedIndex+1)+' / '+cases.length);
+ show('title',r.title);show('story',r.story);
+ const recovered=r.candidate.ordered&&!r.control.ordered;
+ show('impact',recovered?'One order recovered':r.control.ordered?'Purchase preserved':'Cart preserved');
+ el('impact').className='tag '+(recovered?'good':'');
+ el('facts').replaceChildren();
+ for(const fact of ['Selected item '+r.picked,'Deferred item '+r.held,'Revision '+r.old+' → '+r.latest,r.eligible?'Eligible at end':'Restricted at end'])add(el('facts'),'span',fact);
+ el('compare').replaceChildren();draw(r,'control');draw(r,'candidate');
+}
+for(const id of ['run','scenario'])el(id).onchange=render;
+function move(n){const s=el('scenario');s.selectedIndex=(s.selectedIndex+n+cases.length)%cases.length;render()}
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);render();
+</script></html>

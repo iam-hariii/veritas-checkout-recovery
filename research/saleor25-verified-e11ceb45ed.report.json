@@ -1,0 +1,332 @@
+{
+  "image": "sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056",
+  "existing_carts": 54,
+  "concurrent_groups": 14,
+  "background": {
+    "committed": 57,
+    "closed": 237,
+    "stale": 8
+  },
+  "orders": 95,
+  "receipts": 113,
+  "zero_price_lines": 113,
+  "openings": 22,
+  "unsafe_restores": 0,
+  "restricted_commits": 0,
+  "retained": 20,
+  "actions": {
+    "split": 10,
+    "full": 4
+  },
+  "comparison": {
+    "correct": 8,
+    "neither_control": 2,
+    "wrong": 4
+  },
+  "strategies": {
+    "adaptive": {
+      "outcomes": {
+        "partial": 8,
+        "committed": 4,
+        "stale": 2
+      },
+      "orders": 12,
+      "units": 16,
+      "within_10s": 11,
+      "median_result_s": 6.518515342,
+      "median_order_s": 6.165553335,
+      "modeled_value": {
+        "2000": 56000,
+        "5000": 80000,
+        "8000": 104000
+      }
+    },
+    "always_wait": {
+      "outcomes": {
+        "expired": 6,
+        "committed": 8
+      },
+      "orders": 8,
+      "units": 16,
+      "within_10s": 8,
+      "median_result_s": 9.844771321,
+      "median_order_s": 7.6813497435,
+      "modeled_value": {
+        "2000": 80000,
+        "5000": 80000,
+        "8000": 80000
+      }
+    },
+    "always_split": {
+      "outcomes": {
+        "partial": 12,
+        "stale": 2
+      },
+      "orders": 12,
+      "units": 12,
+      "within_10s": 12,
+      "median_result_s": 3.757170278,
+      "median_order_s": 3.2593708550000002,
+      "modeled_value": {
+        "2000": 24000,
+        "5000": 60000,
+        "8000": 96000
+      }
+    }
+  },
+  "groups": [
+    {
+      "index": 0,
+      "scenario": "hold",
+      "delay": 0,
+      "held": "B",
+      "action": "split",
+      "decision_s": 4.074272486,
+      "results": [
+        "partial",
+        "expired",
+        "partial"
+      ],
+      "elapsed_s": [
+        28.212066825,
+        25.891111488,
+        4.213543013
+      ]
+    },
+    {
+      "index": 1,
+      "scenario": "hold",
+      "delay": 0,
+      "held": "A",
+      "action": "split",
+      "decision_s": 4.006295854,
+      "results": [
+        "partial",
+        "expired",
+        "partial"
+      ],
+      "elapsed_s": [
+        5.509309766,
+        10.012481011,
+        1.967745598
+      ]
+    },
+    {
+      "index": 2,
+      "scenario": "release",
+      "delay": 1.5,
+      "held": "B",
+      "action": "full",
+      "decision_s": 2.05599378,
+      "results": [
+        "committed",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        5.436553128,
+        5.162299601,
+        3.300797543
+      ]
+    },
+    {
+      "index": 3,
+      "scenario": "release",
+      "delay": 0.5,
+      "held": "A",
+      "action": "full",
+      "decision_s": 1.34585352,
+      "results": [
+        "committed",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        4.084951505,
+        3.52856835,
+        4.86367128
+      ]
+    },
+    {
+      "index": 4,
+      "scenario": "hold",
+      "delay": 0,
+      "held": "A",
+      "action": "split",
+      "decision_s": 4.029463272,
+      "results": [
+        "partial",
+        "expired",
+        "partial"
+      ],
+      "elapsed_s": [
+        6.195983802,
+        10.015477817,
+        1.65909607
+      ]
+    },
+    {
+      "index": 6,
+      "scenario": "race",
+      "delay": 0,
+      "held": "A",
+      "action": "split",
+      "decision_s": 4.042012351,
+      "results": [
+        "stale",
+        "expired",
+        "stale"
+      ],
+      "elapsed_s": [
+        7.023567985,
+        10.023630279,
+        5.674747523
+      ]
+    },
+    {
+      "index": 7,
+      "scenario": "release",
+      "delay": 0.5,
+      "held": "A",
+      "action": "full",
+      "decision_s": 2.184542233,
+      "results": [
+        "committed",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        8.087176256,
+        7.296670029,
+        9.84358001
+      ]
+    },
+    {
+      "index": 8,
+      "scenario": "release",
+      "delay": 1.5,
+      "held": "B",
+      "action": "full",
+      "decision_s": 3.224931298,
+      "results": [
+        "committed",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        8.069806499,
+        7.334497727,
+        5.571764078
+      ]
+    },
+    {
+      "index": 11,
+      "scenario": "race",
+      "delay": 0,
+      "held": "A",
+      "action": "split",
+      "decision_s": 4.033600191,
+      "results": [
+        "stale",
+        "expired",
+        "stale"
+      ],
+      "elapsed_s": [
+        6.841046882,
+        10.005051772,
+        5.776921357
+      ]
+    },
+    {
+      "index": 13,
+      "scenario": "hold",
+      "delay": 0,
+      "held": "B",
+      "action": "split",
+      "decision_s": 4.055777954,
+      "results": [
+        "partial",
+        "expired",
+        "partial"
+      ],
+      "elapsed_s": [
+        7.998120384,
+        56.172199103,
+        1.937203673
+      ]
+    },
+    {
+      "index": 14,
+      "scenario": "release",
+      "delay": 7,
+      "held": "B",
+      "action": "split",
+      "decision_s": 4.101919648,
+      "results": [
+        "partial",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        7.827113806,
+        9.804989897,
+        6.16097887
+      ]
+    },
+    {
+      "index": 15,
+      "scenario": "release",
+      "delay": 5.5,
+      "held": "A",
+      "action": "split",
+      "decision_s": 4.015371698,
+      "results": [
+        "partial",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        5.481827031,
+        8.848787525,
+        3.217944167
+      ]
+    },
+    {
+      "index": 16,
+      "scenario": "release",
+      "delay": 7,
+      "held": "B",
+      "action": "split",
+      "decision_s": 4.025906018,
+      "results": [
+        "partial",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        6.135122868,
+        9.884552745,
+        2.976498888
+      ]
+    },
+    {
+      "index": 17,
+      "scenario": "release",
+      "delay": 5.5,
+      "held": "A",
+      "action": "split",
+      "decision_s": 4.006564511,
+      "results": [
+        "partial",
+        "committed",
+        "partial"
+      ],
+      "elapsed_s": [
+        5.960792122,
+        8.02820176,
+        2.337308706
+      ]
+    }
+  ],
+  "source": "saleor25-verified-e11ceb45ed.jsonl"
+}

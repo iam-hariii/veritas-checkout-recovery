@@ -1,0 +1,21 @@
+name: Offline evidence replay
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.15'
+      - name: Check candidate and regression suite
+        run: python -B research/verify_rc.py
+      - name: Check demo against audited outcomes
+        run: python -B demo.py --check
+      - name: Check replay controls on desktop and mobile
+        run: python -B demo/check_browser.py "$(command -v google-chrome)"

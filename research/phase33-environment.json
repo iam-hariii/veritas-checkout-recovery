@@ -1,0 +1,8 @@
+{
+  "debug_disabled": false,
+  "no_host_exposure": true,
+  "no_privileged_containers": true,
+  "api_secret_not_in_environment": false,
+  "images_pinned_by_digest": false,
+  "api_explicit_nonroot": false
+}
