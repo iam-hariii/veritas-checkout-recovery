@@ -1,5 +1,7 @@
 # Veritas · Safe checkout recovery for Saleor
 
+[![Offline evidence replay](https://github.com/iam-hariii/veritas-checkout-recovery/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/iam-hariii/veritas-checkout-recovery/actions/workflows/replay.yml) · [Apache 2.0](LICENSE)
+
 **Can a marketplace save a purchase when a listing changes during checkout, without selling a restricted item?**
 
 Veritas tests that question with real Saleor GraphQL mutations in a local fixture. It checks current restrictions before commit, protects the remaining cart and lets a buyer confirm a fresh offer after a verified release.
@@ -62,3 +64,7 @@ In [Phase 38](research/README.md#phase-38---faster-first-cart-checks-and-abandon
 | How were outcomes counted? | [Independent auditor](research/audit39.py), [matched comparison](research/summary39.py) and [experiment history](research/README.md) |
 
 **Status** · Local research candidate 1.0.0-rc.1. Production remains **no-go**. Important gaps include authoritative feed completeness, real buyer identity, payment and inventory side effects, and multi-replica operation. The [release assessment](research/RELEASE.md) details the evidence required before deployment.
+
+## License and attribution
+
+The original Veritas code and documentation are available under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution and the [Saleor BSD 3-Clause notice](third-party-saleor.txt) for upstream terms. Third-party materials retain their own licenses. The Apache grant covers the tooling and documentation only. Raw experiment records and standalone media are outside its scope.

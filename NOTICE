@@ -1,0 +1,15 @@
+Veritas — Safe checkout recovery for Saleor
+Copyright 2026 iam-hariii
+
+Original Veritas source code and documentation are licensed under the
+Apache License, Version 2.0. See LICENSE.
+
+Veritas is an independent research project. The integration tests target
+Saleor. The historical proposals in research/saleor-availability-contention.patch,
+research/saleor-phase9.patch and research/test_variant_availability_contention.py.txt
+exercise Saleor's variant availability logic. They are local test proposals.
+
+Saleor upstream reference
+https://github.com/saleor/saleor/tree/32422bc0e03eb6f099eaa327feba817a6a549190
+Any Saleor-derived portions retain their BSD 3-Clause terms. See
+third-party-saleor.txt for the upstream copyright and license text.
